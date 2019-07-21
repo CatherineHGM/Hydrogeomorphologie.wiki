@@ -18,7 +18,5 @@ En étudiant un cours d’eau, il est clair de constater que son lit change cons
   Ensuite, il y a aussi les cours d’eau en tresses qui se divisent en plusieurs chenaux dont la sinuosité est faible et qui sont reliés entre eux. Ces différents chenaux se retrouvent submergés lorsque le niveau de l’eau augmente. Les caractéristiques de ce type de cours d’eau sont qu’il présente des berges très fragiles et une pente prononcée (Marcoux-Viel, 2015).\
   On retrouve aussi les cours d’eau à anastomoses qui sont similaires aux cours d’eau à tresse, mais qui présente des chenaux beaucoup plus stables. Il présente aussi une pente beaucoup moins prononcée avec une puissance faible. Cette stabilité permet alors l’établissement de la végétation (Marcoux-Viel, 2015).\
   Ainsi, il est dit (Church, 2006) que plus la pente d’un chenal est marquée, plus la stabilité est diminuée et la granulométrie augmentée. Ainsi, pour ces trois paramètres, il y a plus de chances de retrouver un cours d’eau de type rectiligne. Ensuite, plus la pente est faible, plus la stabilité augmente et la granulométrie diminue. Avec l’augmentation de ces trois paramètres, il est donc plus commun de retrouver dans l’ordre, des types de cours d’eau à tresses, à méandre et, enfin, anastomosés.
-![](image/geomorpho.png)
-
-
+![Figure 1 : Schéma expliquant l’évolution de la granulométrie avec la forme du lit (Church, 2006)](https://github.com/Tarekhydro/Hydrogeomorphologie/tree/master/image/geomorpho.png)
 ### Méthode HGM
