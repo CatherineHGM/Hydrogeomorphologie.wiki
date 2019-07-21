@@ -30,7 +30,8 @@ objectifs spécifiques :\
 **rivière afin de rendre son application plus accessible :**\
 a. créer un document de type wiki accessible en ligne avec une description théorique;\
 b. mettre en place des exemples et des exercices simples qui pourront servir aux cours de
-bassin versant (GEO457) et de gestion intégrée de l’eau (GAE707)\
+bassin versant (GEO457) et de gestion intégrée de l’eau (GAE707)
+
 **2) Appliquer des principes hydro-géomorphologiques (HGM) pour appuyer la gestion de la rivière**
 **Tomifobia en Estrie, dans la portion qui traverse la MRC de Memphrémagog. Ces principes visent**
 **plus précisément à :**\
