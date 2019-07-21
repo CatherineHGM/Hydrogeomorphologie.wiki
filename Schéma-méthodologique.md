@@ -1,1 +1,1 @@
-schéma
+![Schéma méthodologique](https://user-images.githubusercontent.com/50757358/61594445-d86f8f00-abb9-11e9-81c0-3c2384c433e5.png)
