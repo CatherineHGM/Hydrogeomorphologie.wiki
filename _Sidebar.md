@@ -1,4 +1,4 @@
-# Approche hydrogéomoprhologique
+# Méthode HGM
 
 * [Home](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki)
 
