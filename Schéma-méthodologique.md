@@ -1,1 +1,1 @@
-![Schéma méthodologique](https://user-images.githubusercontent.com/50757358/61594445-d86f8f00-abb9-11e9-81c0-3c2384c433e5.png)
+![GAE502_schema_methodologique](https://user-images.githubusercontent.com/50757358/62426421-ac243a00-b6b2-11e9-8792-f452e0ab4ad7.png)
