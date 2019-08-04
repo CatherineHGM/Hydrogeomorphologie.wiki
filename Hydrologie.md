@@ -1,6 +1,4 @@
-# 1-État des connaissances 
-
-## 1.1.Notions d’hydrologie : 
+# 1.1.Notions d’hydrologie : 
 
 L’application des principes hydrogéomorphologiques (HGM) d’une rivière implique de se familiariser avec les notions d’hydrologie, de géomorphologie et sur les modalités de mise en œuvre des méthodes HGM. Cette partie du travail est basée sur l’étude et la compréhension des éléments généraux en hydrologie qui par la suite seront importants pour comprendre le comportement d’une rivière. Ceci implique de définir les concepts principaux de l’hydrologie notamment le cycle hydrologique, la notion de bassin versant, la dynamique des cours d’eau ainsi que les activités anthropiques susceptibles d’influencer cette dynamique. 
 
