@@ -2,7 +2,7 @@
 
 * [Acceuil](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki)
 * [Historique de la méthode](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Historique-de-la-m%C3%A9thode)
-
+* [Description de la méthode](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Description-de-la-m%C3%A9thode)
 # Contenu
 
 * [Hydrologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Hydrologie)
