@@ -1,4 +1,4 @@
-# 2.1.1	Historique de la méthode
+# Historique de la méthode
 
 En France, c’est en 1935 qu’on voit apparaître les premières cartographies hydrologiques qualitatives. Il s’agissait de plans de surfaces submersibles qui illustraient à l’échelle 1/ 25 000 les plus hautes eaux connues. Ces cartes se basaient sur les photographies aériennes, des enquêtes terrain et les traces laissées par les crues antérieures (Ballais et al., 2011; Garry et al., 2002). L’augmentation de l’urbanisation dans les années 1950 et des activités industrielles dans les années 1970 dans les zones inondables ont forcé l’arrivée de réglementations strictes pour une meilleure gestion du territoire. Les balbutiements de la méthode HGM sont apparus avec l’arrivée de la loi TAZIEFF en 1982 (Montané, 2014). Pour admettre cette loi, entourant l’indemnisation des victimes de catastrophes naturelles, des études de risques précises devaient être produites pour mieux structurer l’occupation du sol. 
 
