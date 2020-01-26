@@ -1,7 +1,7 @@
 # Méthode HGM
 
 * [Acceuil](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki)
-* [Historique de la méthode] (https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Historique-de-la-m%C3%A9thode)
+* [Historique de la méthode](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Historique-de-la-m%C3%A9thode)
 
 # Contenu
 
