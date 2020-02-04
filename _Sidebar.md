@@ -12,6 +12,4 @@
 * [Méthode HGM](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/M%C3%A9thode-HGM)
 * [Indices](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Les-indices-caract%C3%A9risant-la-bande-riveraine)
 
-# Guide technique
-
 # Données pour chaque étape de la méthode
