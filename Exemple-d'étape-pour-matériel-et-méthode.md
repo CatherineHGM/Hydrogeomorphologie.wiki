@@ -46,7 +46,7 @@ https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Doc
 <p align="center"><b>(COMMENCER AVEC L’ANNÉE DE VOTRE CHOIX)</b></p>
 
 (1) Créer un fichier shapefile grâce à l’outil ![](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutshapefile.PNG)‘_Nouvelle couche shapefile_’<br>
-(2) Ce menu apparaît et il vous faut créer un polygone en prenant soint de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisée.<br>
+(2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisée.<br>
 ![](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/vectorisation.PNG)<br>
 (3) Le fichier apparaît dans le menu de gauche<br>
 (4) Faites un clic droit sur le fichier et cliquer sur ‘_Basculer en mode édition_‘<br>
@@ -81,7 +81,7 @@ Les tronçons sont représentés en vert. À partir d’en haut à droite, le pr
 
 <h2 align="center">Tracer l'axe principal des méandres</h2>
 <p align="center"><b>(Servez vous des fichiers vectorisés pour les années 1945 et 2018)</b></p>
-<p align="center"><b>Les années 1979 et 2007 ont été ajoutées</b></p>
+<p align="center"><b>Les années 1979 et 2007 ont été ajoutées à titre d'exemple</b></p>
 
 (1) Une fois tous les lits mineur en vue sur la carte, créer un Shapefile ‘Ligne’<br>
 (2) Procéder de la même façon qu’à l’étape précédente pour tracer votre axe<br>
