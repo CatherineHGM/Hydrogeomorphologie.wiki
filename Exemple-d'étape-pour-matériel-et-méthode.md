@@ -22,7 +22,7 @@ Une fois ces changements prises en compte, il est possible de tracer l’axe pri
 <h2 align="center">Travail pratique 1</h2> 
 <h2 align="center">Déterminer l’amplitude maximale</h2>
 
-1-Numérisation du lit de la rivière pour les années 1945 et 2018 
+<h2 align="center">Numérisation du lit de la rivière pour les années 1945 et 2018 </h2>
 
 Cliquer sur l’adresse suivante :
 https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Documents/TP1_mobilitee?csf=1&e=Ogravx
