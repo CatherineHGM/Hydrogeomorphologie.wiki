@@ -55,7 +55,7 @@ https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Doc
 
 N’oubliez pas de sauvegarder votre édition avec l’outil ‘_Enregistrer les modifications de la couche_’ ![](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘_Édition_’ en cliquant sur ‘_Basculer en mode édition_’.
 
-Dépendamment de la longueur que vous choisissez de vectoriser, le résultat devrait ressembler à ceci:
+Dépendamment de la longueur que vous choisissez de vectoriser, le résultat devrait ressembler à ceci:<br>
 ![](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/resultat%20vectorisation.PNG)<br>
 
 En jaune, on distingue l’année 1945 et en brun l’année 2018. Remarquez comment le lit de la rivière à changé entre ces années.
