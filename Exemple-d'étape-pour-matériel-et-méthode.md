@@ -98,9 +98,9 @@ Les lignes en pointillées représentent l’axe principal. L’année 1945 est 
 (1) Créer une entité polygonale<br>
 (2) Tracer le polygone en prenant le maximum d’amplitude des 4 années étudiées pour chaque tronçon<br>
 <p align="center"><b>Une fois le polygone obtenu, rajouter 5 m pour combler l’erreur dû au géoréferencement</b></p>
-(3) Cliquer sur l’onglet ‘_Traitement_’ >> '_Boîte à outils_'<br>
-(4) Écrivez '_buffer_' sur l’onglet ‘_Rechercher…_’ de la ‘_Boite à outils de traitements_’<br>
-(5) Sélectionner ‘_Tampon_’ dans l’onglet ‘_Géométrie vectorielle_’<br>
+(3) Cliquer sur l’onglet ‘Traitement’ => 'Boîte à outils'<br>
+(4) Écrivez ‘buffer’ sur l’onglet ‘Rechercher…’ de la ‘Boite à outils de traitements’<br>
+(5) Sélectionner ‘Tampon’ dans l’onglet ‘Géométrie vectorielle’<br>
 
 ![](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/tampon.PNG)<br>
 
