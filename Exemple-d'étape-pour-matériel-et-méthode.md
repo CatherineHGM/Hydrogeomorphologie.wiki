@@ -120,10 +120,18 @@ Selon la mobilité de la zone, une couverture de photographies aériennes 1979 e
 
 ## Références
 
-Choné, G., 2013. L’espace de mobilité des rivières du sud du Québec : implications pour les
+- Choné, G., 2013. L’espace de mobilité des rivières du sud du Québec : implications pour les
 écosystèmes et la gestion des rivières dans une perspective de changements climatiques., Mémoire de maîtrise, Université Concordia.
 
-Parish Geomorphic, 2004. Belt width delineation procedures, Rapport technique 98-023. 
+- Demers, S. et Massé, S., 2017, Cartographie des aléas fluviaux de la rivière coaticook : diagnostic,
+méthodologie et recommandations, p. 39.
+
+- Lelièvre, M.A., Buffin-Bélanger, T. et Morneau, F., 2008, L’approche hydrogéomorphologique pour
+la cartographie des zones à risque d’inondation dans les vallées de petites et moyennes tailles :
+un exemple commenté pour la vallée de la rivière-au-renard, dans Comptes rendus de la 4ième
+conférence canadienne sur les géorisques : des causes à la gestion.
+
+- Parish Geomorphic, 2004. Belt width delineation procedures, Rapport technique 98-023. 
 
 
 
