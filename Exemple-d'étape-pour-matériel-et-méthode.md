@@ -19,10 +19,10 @@ _Figure 1 - Photos tirés du cours de bassin versant (GEO457)_
 
 Une fois ces changements prises en compte, il est possible de tracer l’axe principal des méandres. C’est à partir de cet axe qu’il est possible par la suite de déterminer la mobilité de la rivière. À partir de l’axe principal des méandres, on doit calculer la distance qui le sépare du point maximum que la rivière à atteint à travers les années. Par-delà la mesure de la distance obtenue avec l’axe principal des méandres, il faut ajouter 5 mètres pour prendre en compte l’erreur dû au géoréférencement (Parish, 2004). L'espace de mobilité peut alors être tracé.
 
-<h2 align="center">Travail pratique 1</h2> 
-<h2 align="center">Déterminer l’amplitude maximale</h2>
+<h1 align="center">Travail pratique 1</h1> 
+<h1 align="center">Déterminer l’amplitude maximale</h1>
 
-<h2 align="center">Numérisation du lit de la rivière pour les années 1945 et 2018 </h2>
+<h2 align="center">Vectorisation du lit de la rivière pour les années 1945 et 2018 </h2>
 
 Cliquer sur l’adresse suivante :
 https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Documents/TP1_mobilitee?csf=1&e=Ogravx
