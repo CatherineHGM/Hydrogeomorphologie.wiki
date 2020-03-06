@@ -1,4 +1,4 @@
-<h1 align="center">Cartographier la mobilité de la rivière. Travail pratique 1</h1> 
+<h1 align="center">Travail pratique 1</h1> 
 <h2 align="center">Déterminer l’amplitude maximale</h2>
 
 <h3 align="center">Vectorisation du lit de la rivière pour les années 1945 et 2018 </h3>
