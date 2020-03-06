@@ -27,6 +27,8 @@ https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Doc
 1) Créer un fichier shapefile grâce à l’outil ![Figure 2](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutshapefile.PNG) ‘Nouvelle couche shapefile’
 2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé.<br>
 ![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/vectorisation.PNG)<br>
+**Figure 2 représentant la création d'une nouvelle couche Shapefile**<br>
+
 3) Le fichier apparaît dans le menu de gauche<br>
 4) Faites un clic droit sur le fichier et cliquer sur ‘Basculer en mode édition‘<br>
 5) Cliquer sur ‘Ajouter une entité polygonale’![Figure 4](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/entite%20polygonale.PNG) situé dans le menu en haut et tracer le polygone en essayant de suivre le tracé du lit mineur le mieux possible (servez-vous de l’outil ‘Zoom’)<br>
@@ -36,7 +38,7 @@ https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Doc
 
 Dépendemment de la longueur que vous choisissez de vectoriser, le résultat devrait ressembler à ceci :<br>
 ![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/resultat%20vectorisation.PNG)<br>
-**Figure 2 représentant un exemple de vectorisation**
+**Figure 3 représentant un exemple de vectorisation**
 
 En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comment le lit de la rivière à changé entre ces années.
 
@@ -72,10 +74,10 @@ Les lignes en pointillé représente l’axe principal. L’année 1945 est en j
 
 <h2 align="center">Déterminer l’amplitude maximale</h2>
 1) Créer une entité polygonale; <br>
-2) Tracer le polygone en prenant le maximum d’amplitude des 4 années étudiées pour chaque tronçon;<br>
-**Une fois le polygone obtenu rajouter 5 m pour combler l’erreur dû au géoréferencement**;<br>
+2) Tracer le polygone en prenant le maximum d’amplitude des 4 années étudiées pour chaque tronçon; <br>
+<h4 align="center">Une fois le polygone obtenu rajouter 5 m pour combler l’erreur dû au géoréferencement</h4>
 3) Cliquer sur l’onglet ‘Traitement’ >> Boîte à outils;<br>
-4) Écrivez **buffer** sur l’onglet ‘Rechercher…’ de la ‘Boite à outils de traitements’;<br>
+4) Écrivez <b>buffer</b> sur l’onglet ‘Rechercher…’ de la ‘Boite à outils de traitements’;<br>
 5) Sélectionner ‘Tampon’ dans l’onglet ‘Géométrie vectorielle’;<br>
 6) Dans la fenêtre qui apparaît sélectionner votre couche source (le polygone que vous venez de créer);<br>
 7) Régler la distance sur 5 mètres dans l’onglet ‘Distance’;<br>
