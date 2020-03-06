@@ -61,6 +61,39 @@ Les tronçons sont représentés en vert. À partir d’en haut à droite, le pr
 (Servez vous des fichiers vectorisés pour les années 1945 et 2018)<br>
 Les années 1979 et 2007 ont été ajoutées</h2>
 
+1) Une fois tous les lits mineur en vue sur la carte, créer un Shapefile ‘Ligne’; <br>
+2) Procéder de la même façon qu’a l’étape précédente pour tracer votre axe; <br>
+3) Tracer l’axe principal des méandres.<br>
+
+**Le résultat devrait ressembler à ceci :**<br>
+![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_principal.PNG)<br>
+**Figure 5 représentant l'axe principal des méandres**<br>
+Les lignes en pointillé représente l’axe principal. L’année 1945 est en jaune, 1979 en violet, 2007 en gris et 2018 en brun.
+
+<h2 align="center">Déterminer l’amplitude maximale</h2>
+1) Créer une entité polygonale; <br>
+2) Tracer le polygone en prenant le maximum d’amplitude des 4 années étudiées pour chaque tronçon;<br>
+**Une fois le polygone obtenu rajouter 5 m pour combler l’erreur dû au géoréferencement**;<br>
+3) Cliquer sur l’onglet ‘Traitement’ >> Boîte à outils;<br>
+4) Écrivez **buffer** sur l’onglet ‘Rechercher…’ de la ‘Boite à outils de traitements’;<br>
+5) Sélectionner ‘Tampon’ dans l’onglet ‘Géométrie vectorielle’;<br>
+6) Dans la fenêtre qui apparaît sélectionner votre couche source (le polygone que vous venez de créer);<br>
+7) Régler la distance sur 5 mètres dans l’onglet ‘Distance’;<br>
+8) Précisez l’emplacement et le nom de la couche créé dans l’onglet ‘Mise en tampon’;<br>
+9) Appuyer sur ‘Exécuter’.<br>
+
+Voici un exemple de résultat : <br>
+![Figure 11](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/amplitude%20maximale.PNG)<br>
+**Figure 6 représentant l'amplitude maximale des méandres**<br>
+
+L’amplitude maximale est représenté par le polygone violet. Pour une meilleure visualisation, les années 1945 et 2018 ont été représentées, mais les années 1979 et 2007 ont aussi été utilisées pour le tracé de l’amplitude maximale. 
+
+
+
+
+
+
+
 
 
 
