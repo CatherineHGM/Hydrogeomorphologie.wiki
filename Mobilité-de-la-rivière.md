@@ -90,7 +90,7 @@ Voici un exemple de résultat : <br>
 
 L’amplitude maximale est représenté par le polygone violet. Pour une meilleure visualisation, les années 1945 et 2018 ont été représentées, mais les années 1979 et 2007 ont aussi été utilisées pour le tracé de l’amplitude maximale. 
 
-
+<h2 align="center">Fin du TD1!</h2>
 
 
 
