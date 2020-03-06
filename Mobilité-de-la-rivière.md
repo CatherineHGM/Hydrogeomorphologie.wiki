@@ -15,3 +15,8 @@ Télécharger les fichiers :
 1)Cliquer sur l’onglet ‘Couche’ situé en haut à gauche <br>
 2)Cliquer sur ‘Ajouter une couche’ ensuite ‘Ajouter une couche raster…’ <br>
 3)Ce menu apparaît: <br>
+![Figure 1](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/menu%20ajout.PNG)
+
+
+
+
