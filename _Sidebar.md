@@ -6,7 +6,7 @@
 
 # MATÉRIEL ET MÉTHODE
 * [Théorie sur la mobilité de la rivière](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Th%C3%A9orie-sur-la-mobilit%C3%A9-de-la-rivi%C3%A8re)
-* [Mobilité de la rivière](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Mobilit%C3%A9-de-la-rivi%C3%A8re)
+* [Mobilité de la rivière (TD1)](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Mobilit%C3%A9-de-la-rivi%C3%A8re)
 * [Théorie sur la délimitation du lit majeur](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/D%C3%A9termination-du-lit-majeur)
 * [Hydrologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Hydrologie)
 * [Géomorphologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/G%C3%A9morphologie) 
