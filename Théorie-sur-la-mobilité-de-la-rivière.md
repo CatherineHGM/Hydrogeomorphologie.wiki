@@ -16,3 +16,18 @@ La première étape de détermination de l’espace de mobilité est réalisée 
 _Figure 1 - Photos tirés du cours de bassin versant (GEO457)_
 
 Une fois ces changements prises en compte, il est possible de tracer l’axe principal des méandres. C’est à partir de cet axe qu’il est possible par la suite de déterminer la mobilité de la rivière. À partir de l’axe principal des méandres, on doit calculer la distance qui le sépare du point maximum que la rivière à atteint à travers les années. Par-delà la mesure de la distance obtenue avec l’axe principal des méandres, il faut ajouter 5 mètres pour prendre en compte l’erreur dû au géoréférencement (Parish, 2004). L'espace de mobilité peut alors être tracé.
+
+## Références
+
+- Choné, G., 2013. L’espace de mobilité des rivières du sud du Québec : implications pour les
+écosystèmes et la gestion des rivières dans une perspective de changements climatiques., Mémoire de maîtrise, Université Concordia.
+
+- Demers, S. et Massé, S., 2017, Cartographie des aléas fluviaux de la rivière coaticook : diagnostic,
+méthodologie et recommandations, p. 39.
+
+- Lelièvre, M.A., Buffin-Bélanger, T. et Morneau, F., 2008, L’approche hydrogéomorphologique pour
+la cartographie des zones à risque d’inondation dans les vallées de petites et moyennes tailles :
+un exemple commenté pour la vallée de la rivière-au-renard, dans Comptes rendus de la 4ième
+conférence canadienne sur les géorisques : des causes à la gestion.
+
+- Parish Geomorphic, 2004. Belt width delineation procedures, Rapport technique 98-023. 
