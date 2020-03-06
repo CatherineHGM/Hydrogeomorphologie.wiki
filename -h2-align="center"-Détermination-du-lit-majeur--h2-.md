@@ -1,4 +1,4 @@
-<h1 align="center">TD2 sur la détermination du lit majeur</h1>
+<h2 align="center">TD2 sur la détermination du lit majeur</h2>
 Comme le lit majeur représente le territoire inondé en cas de crues importantes, il est essentiel de le délimiter précisément. Cette délimitation permet ensuite d’étudier l’occupation du sol à l’intérieur du lit majeur et établir des indices pour sa caractérisation. La délimitation du lit majeur a été accomplie par l’interprétation de données dérivées du lidar. Comme mentionné par Montané et al. (2014), l’utilisation d’un modèle numérique de terrain (MNT) combiné avec un modèle numérique de pente (MNP) est la méthode la plus efficace pour délimiter le lit majeur. Pour identifier ce lit, quatre étapes ont été suivies : (1) La Préparation du MNT; (2) la préparation du MNP ; (3) La superposition des modèles et délimitation du lit majeur; et finalement (4) Validation et ajustement de la limite du lit majeur.
 
 1.1.1 La préparation du MNT.
