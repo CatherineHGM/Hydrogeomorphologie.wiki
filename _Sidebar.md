@@ -6,6 +6,7 @@
 
 # MATÉRIEL ET MÉTHODE
 * [Schéma méthodologique](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Sch%C3%A9ma-m%C3%A9thodologique)
+* [Théorie sur la mobilité de la rivière](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Th%C3%A9orie-sur-la-mobilit%C3%A9-de-la-rivi%C3%A8re)
 * [Mobilité de la rivière](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Exemple-d'%C3%A9tape-pour-mat%C3%A9riel-et-m%C3%A9thode)
 * [Hydrologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Hydrologie)
 * [Géomorphologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/G%C3%A9morphologie) 
