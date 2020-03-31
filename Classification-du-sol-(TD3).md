@@ -1,1 +1,28 @@
 # Classification du sol
+
+Avec l'identification du lit majeur il est possible de classifier le sol. Pour cela, télécharger les trois photos aériennes suivantes:<br>
+https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fbagt2301%5Fusherbrooke%5Fca%2FDocuments%2FTravaux%20dirig%C3%A9s<br>
+
+<b>Aller sur TD1 => Photos aerienne<b><br>
+
+(1)175_4991_2018<br>
+(2)175_4989_2018<br>
+(3)175_4987_2018<br>
+
+Une fois ces images téléchargées, servez-vous de la délimitation du lit majeur obtenu au TD2 et de la vectorisation du lit mineur dans le TD1. Vous pouvez commencer la classification. Assurez-vous d'avoir ces couches séléectionnées lorsque vous procédez à la classification du sol.<br>
+
+<h3 align="center">Classification du sol sur QGIS<br></h3>
+
+1) Créer une entité polygonale du nom de <b>Occupation_sol</b>  ![Figure 2](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutshapefile.PNG) ‘Nouvelle couche shapefile’
+2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé. Vous devez ajouter une colonne dans la section <b> Nouveau champ </b> et la nommer <b>Type_occupation</b>.<br> 
+4) Cliquer finalement sur <b> Ajouter à la liste des champs </b> <br>
+5) Cliquer sur OK<br>
+![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/vectorisation.PNG)<br>
+**Figure 2 représentant la création d'une nouvelle couche Shapefile**<br>
+
+6) Le fichier apparaît dans le menu de gauche<br>
+7) Faites un clic droit sur le fichier et cliquer sur ‘Basculer en mode édition‘<br>
+8) Cliquer sur ‘Ajouter une entité polygonale’![Figure 4](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/entite%20polygonale.PNG) situé dans le menu en haut et tracer le polygone en essayant de suivre le tracé de votre zone d'occupation du sol (servez-vous de l’outil ‘Zoom’)<br>
+9) Une fois le polygone crée faites un clic droit, ajouter un <b>id</b> ainsi qu'un <b>type d'occupation</b>, cliquer sur ‘OK’. 
+
+**N’oubliez pas de sauvegarder votre édition avec l’outil ‘Enregistrer les modifications de la couche’![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘Édition’ en cliquant sur ‘Basculer en mode édition’. Les choix de classification du sol sont Arborée, Arbustive, Champ, Friche/paturage, Infrastructure, Milieu humide, Plan d'Eau et milieu humide.**
