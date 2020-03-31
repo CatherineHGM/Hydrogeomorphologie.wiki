@@ -26,7 +26,8 @@ La méthode HGM n'utilise pas un, mais plusieurs domaines pour arriver à ses fi
 <b>Image tiré de Buffin-Bélanger </b>
 
 (3) Elle utilise la photo interprétation pour identifier les lits des cours d'eau mais aussi pour classifier le sol et rendre compte de sa vulnérabilité: <br>
-![Classification](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/photo%20a%C3%A9rienne_attrayant.PNG)<br>
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/photo%20a%C3%A9rienne_attrayant.PNG" width="500" height="500" />
+<br>
 <b>Orthophotographie (2018) tirée de La Table des MRC de l’Estrie</b>
 
 Cette nouvelle perspective prend de l’ampleur. C’est pourquoi dans le cadre d’un projet APP, nous désirons la formaliser à l’aide des documents présentement disponibles, mais qui demandent une synthèse. Ce travail de vulgarisation de la théorie HGM permettra une intégration dans le cadre de cours en géomatique en plus de devenir un point de contact pour ceux
