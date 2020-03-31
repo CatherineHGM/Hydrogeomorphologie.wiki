@@ -15,6 +15,20 @@ ou corridor de liberté. Pour avoir une idée de l'importance de l'identificatio
 [![](http://img.youtube.com/vi/IzrwF4XKUBk/0.jpg)](http://www.youtube.com/watch?v=IzrwF4XKUBk "© agence de l’eau Rhône Méditerranée Corse / Big Bang Communication")<br>
 <b>© agence de l’eau Rhône Méditerranée Corse / Big Bang Communication</b>
 
+### Pourquoi la méthode HGM?
+La méthode HGM n'utilise pas un, mais plusieurs domaines pour arriver à ses fins. C'est cet aspect qui en fait une méthode très intéressante pour identifier les zones d'inondation plus précisément.
+(1) Elle utilise la caractérisation des lits morphologiques <br>
+![Lits morphologiques](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/photo1siteattrayant.PNG)<br>
+
+(2) Elle utilise les données LIDAR pour identifier les traces d'inondation <br>
+![LIDAR](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/LIDARriv.PNG)<br>
+<b>Image tiré de Buffin-Bélanger </b>
+
+(3) Elle utilise la photo interprétation pour classifier le sol et rendre compte de sa vulnérabilité
+![Classification]()<br>
+
+
+
 Il est possible d’établir cet espace de liberté à l’aide des données LiDAR (MNT) et
 des photographies aériennes historiques. Cette nouvelle perspective prend de l’ampleur. C’est pourquoi
 dans le cadre d’un projet APP, nous désirons la formaliser à l’aide des documents présentement
@@ -25,3 +39,6 @@ qui veulent mieux comprendre ces principes.
 Au-delà de l’aspect académique, un travail pratique d’identification de l’espace de liberté devra
 s’appliquer sur la rivière Tomifobia en Estrie pour mieux appuyer les partenaires régionaux (la MRC de
 Memphrémagog) à proposer des solutions adaptées à la dynamique de la rivière. 
+
+### Références
+https://www.securitepublique.gouv.qc.ca/fileadmin/Documents/securite_civile/colloques/2016/buffin-belanger.pdf
