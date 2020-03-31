@@ -24,13 +24,4 @@ qui veulent mieux comprendre ces principes.
 
 Au-delà de l’aspect académique, un travail pratique d’identification de l’espace de liberté devra
 s’appliquer sur la rivière Tomifobia en Estrie pour mieux appuyer les partenaires régionaux (la MRC de
-Memphrémagog) à proposer des solutions adaptées à la dynamique de la rivière. Il est pertinent de
-mentionner qu’un projet similaire est présentement entrepris à l’Université de Sherbrooke sur deux
-autres MRC (Coaticook et Haut Saint-François). Comme la rivière Tomifobia s’écoule à la fois sur le
-territoire de la MRC de Memphrémagog et de la MRC de Coaticook, le portrait de cette rivière serait
-complet. Notre intention est d’appuyer les étudiants en APP avec un professionnel de recherche et des
-partenaires pleinement actifs dans l’application des principes HGM en Estrie afin de créer plusieurs
-foyers d’application. Les retombées attendues du projet sont doubles, en conformité avec les deux
-objectifs spécifiques :\
-(1) rendre accessibles les principes HGM pour la gestion des cours d’eau au Québec et\
-(2) appliquer les principes sur la rivière Tomifobia. 
+Memphrémagog) à proposer des solutions adaptées à la dynamique de la rivière. 
