@@ -9,7 +9,13 @@ de nombreux problèmes tels que l’augmentation des débits en période de crue
 berges, ce qui contribue à accroître l’érosion. Or depuis quelques années, une nouvelle perspective
 émerge qui tend à éviter l’intervention humaine dans la gestion des cours d’eau. Le principe sur lequel
 repose cette proposition est l’identification des endroits où la rivière exige un espace de liberté naturel
-ou corridor de liberté. Il est possible d’établir cet espace de liberté à l’aide des données LiDAR (MNT) et
+ou corridor de liberté. Pour avoir une idée de l'importance de l'identification de l'espace de liberté, nous avons placé cette vidéo:<br>
+
+### Une nouvelle gestion des rivières arrive à l’heure de la Gemapi <br>
+[![](http://img.youtube.com/vi/IzrwF4XKUBk/0.jpg)](http://www.youtube.com/watch?v=IzrwF4XKUBk "© agence de l’eau Rhône Méditerranée Corse / Big Bang Communication")<br>
+<b>© agence de l’eau Rhône Méditerranée Corse / Big Bang Communication</b>
+
+Il est possible d’établir cet espace de liberté à l’aide des données LiDAR (MNT) et
 des photographies aériennes historiques. Cette nouvelle perspective prend de l’ampleur. C’est pourquoi
 dans le cadre d’un projet APP, nous désirons la formaliser à l’aide des documents présentement
 disponibles, mais qui demandent une synthèse. Ce travail de vulgarisation de la théorie HGM permettra
