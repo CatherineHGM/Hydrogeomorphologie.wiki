@@ -26,3 +26,20 @@ Une fois ces images téléchargées, servez-vous de la délimitation du lit maje
 9) Une fois le polygone crée faites un clic droit, ajouter un <b>id</b> ainsi qu'un <b>type d'occupation</b>, cliquer sur ‘OK’. 
 
 **N’oubliez pas de sauvegarder votre édition avec l’outil ‘Enregistrer les modifications de la couche’![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘Édition’ en cliquant sur ‘Basculer en mode édition’. Les choix de classification du sol sont Arborée, Arbustive, Champ, Friche/paturage, Infrastructure, Milieu humide, Plan d'Eau et milieu humide.**
+
+10) Ajouter une symbologie catégorisé pour faire ressortir les différentes classifications<br>
+11) Faite un clic droit sur votre couche et sélectionner <b>Propriétés...</b> <br>
+12) Dans le menu qui apparaît, sélectionner <b>Symbologie</b> <br>
+13) Dans la fenêtre de droite sélectionner <b> Catégorisé </b> à la 1er ligne <br>
+14) Dans la section <b>Colonne</b> choisissez votre colonne d'occupation du sol <br>
+15) Cliquer sur le bouton <b>Classer</b> et les différentes valeurs apparaissent avec une couleur différente. <br>
+![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/symbologie_attrayant.PNG)<br>
+<b> Fiigure 3 représentant la symbologie de notre couche Occupation_sol</b>
+
+**Si la couleur ne vous convient pas pour une valeur vous pouvez la sélectionner individuellement pour choisir une autre couleur**
+
+Le résultat attendu devrait s'approcher de celui-ci:<br>
+![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/classification_sol_attrayant.PNG)<br>
+<b>Figure 4 résultat obtenu suite à la classification du sol</b>
+
+
