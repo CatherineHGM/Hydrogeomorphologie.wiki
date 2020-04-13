@@ -1,8 +1,6 @@
 # AQUATHICK  
 # Nature du projet
 
-**A FAIRE => acceuil(pourquoi HGM, le rendre attrayant, image, textes, etc)**
-
 Entre les années ’30 et ’70, un effort important a été fait au Québec pour « linéariser » les cours d’eau
 pour les besoins en agriculture ou pour du bâti. Cette propension à contrôler le flot des rivières a causé
 de nombreux problèmes tels que l’augmentation des débits en période de crue et une instabilité des
