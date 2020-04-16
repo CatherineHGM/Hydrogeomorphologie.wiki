@@ -92,7 +92,7 @@ Les années 1979 et 2007 ont été ajoutées</h2>
 3) Tracer l’axe principal des méandres.<br>
 
 **Le résultat devrait ressembler à ceci :**<br>
-![Figure 14](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_principal.PNG)<br>
+![Figure 14](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_princ.PNG)<br>
 _Figure 9 représentant l'axe principal des méandres_<br>
 Les lignes en pointillé représente l’axe principal. L’année 1945 est en jaune, 1979 en violet, 2007 en gris et 2018 en brun.
 
@@ -109,7 +109,7 @@ Les lignes en pointillé représente l’axe principal. L’année 1945 est en j
 9) Appuyer sur ‘Exécuter’.<br>
 
 Voici un exemple de résultat : <br>
-![Figure 15](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/amplitude%20maximale.PNG)<br>
+![Figure 15](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ampl.PNG)<br>
 _Figure 10 représentant l'amplitude maximale des méandres_<br>
 
 L’amplitude maximale est représenté par le polygone violet. Pour une meilleure visualisation, les années 1945 et 2018 ont été représentées, mais les années 1979 et 2007 ont aussi été utilisées pour le tracé de l’amplitude maximale. 
