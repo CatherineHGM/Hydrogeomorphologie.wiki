@@ -14,6 +14,5 @@
 * [Délimitation du lit majeur (TD2)](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/D%C3%A9limitation-du-lit-majeur-(TD2))
 * [Théorie sur la classification du sol](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Th%C3%A9orie-sur-la%20classification-du-sol)
 * [Classification du sol (TD3)](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Classification-du-sol-(TD3))
-* [Méthode HGM](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/M%C3%A9thode-HGM)
-* [Indices](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Les-indices-caract%C3%A9risant-la-bande-riveraine)
+
 
