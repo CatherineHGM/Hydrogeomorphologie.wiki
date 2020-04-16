@@ -1,6 +1,7 @@
 Cliquer sur le lien suivant:
-https://usherbrooke-my.sharepoint.com/personal/biaj1701_usherbrooke_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fbiaj1701%5Fusherbrooke%5Fca%2FDocuments%2FTP2%5Flit%5Fmajeur%20%28copie%29%2Ezip&parent=%2Fpersonal%2Fbiaj1701%5Fusherbrooke%5Fca%2FDocuments&ct=1583505714839&or=OWA-NT&cid=c1e94282-ae90-4e24-b2b6-ede476b9ccdb&originalPath=aHR0cHM6Ly91c2hlcmJyb29rZS1teS5zaGFyZXBvaW50LmNvbS86dTovZy9wZXJzb25hbC9iaWFqMTcwMV91c2hlcmJyb29rZV9jYS9FVTBzVVlMSzBUNU5xTk1FbU56VlpXWUJyZ2UyVUNrUHpDWnM4aVp0dGNWeDRnP3J0aW1lPTVvVDRpTnpCMTBn
+https://usherbrooke-my.sharepoint.com/:u:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD2.zip?csf=1&web=1&e=2xCif7
 
+**Télécharger les deux fichiers .tif**
 
 Ajouter le MNT et le MNP sur QGIS:
 
@@ -8,7 +9,7 @@ Ajouter le MNT et le MNP sur QGIS:
 2) Cliquer sur ‘Ajouter une couche’ ensuite ‘Ajouter une couche raster…’; <br>
 3) Ce menu apparaît: <br>
 
-![Figure 1](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/menu%20ajout.PNG)
+![Figure 1](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutmnpmnt.PNG)
 **Figure 1 - Représente l'ajout de MNT et MNP à partir de QGIS**<br>
 
 ---
