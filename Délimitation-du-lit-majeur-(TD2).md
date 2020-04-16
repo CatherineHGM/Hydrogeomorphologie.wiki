@@ -76,7 +76,7 @@ Grâce à cette superposition, il est possible de tracer le lit majeur en passan
 Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m maximum de différence. Ainsi, on peut voir dans le 2e tronçon, la couleur verte qui représente 197m et la couleur violet qui représente 198m qui sont dans le même lit majeur. 
 
 <b>Le résultat devrait ressembler à ceci:</b><br>
-![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/Resultat%20d%C3%A9limitation%20lit%20majeur.png)<br>
+![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/limaj.PNG)<br>
 <b>Figure 9 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
 
 
