@@ -43,6 +43,7 @@ Cette symbologie, simulant des courbes de niveau, permet à l’interprète de r
 2) Cliquer sur 'Propriétés...'<br>
 3) Cliquer sur l'onglet 'Symbologie' situé à gauche<br>
 4) Dans l'onglet 'Type de rendu' choisir 'Couleurs à bandes multiples'<br>
+**Remarquez que l'encadré 'Min' doit être réglé à 11, car on sélectionne uniquement les pentes supérieures à 11% comme proposé par Montané et al. (2014). Ce choix permet de mieux identifier les berges de la rivière ainsi que les ruptures de pente qui caractérisent les limites du lit majeur.**
 5) Cliquer sur 'OK' 
 
 <b>Le résultat devrait s'approcher de celui-ci:</b><br>
