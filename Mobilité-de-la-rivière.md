@@ -63,6 +63,8 @@ En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comm
 6) Une fois la ligne créé faites un clic droit, ajouter un id et cliquer sur ‘OK’.
 
 Une fois tous les lignes créés, si vous n'êtes pas sûr du type de chenal alors utiliser l’indice de sinuosité de Brice. Pour chaque section noter le type de chenal (rectiligne, sinueux ou à méandre).
+1) Une fois la règle sélectionné, mesurer le talweg
+2) Procéder de la même façon pour la distance 
 
 Si 2 chenaux se suivent et sont du même type, utiliser le modèle de pente pour vous assurer qu'ils représentent un seul segment. Le résultat final devrait ressembler à ceci tout dépendamment de l’endroit étudié :<br>
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/troncons.PNG)<br>
