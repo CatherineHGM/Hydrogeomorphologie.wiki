@@ -110,9 +110,7 @@ Les lignes en pointillé représente l’axe principal. L’année 1945 est en j
 
 Voici un exemple de résultat : <br>
 ![Figure 15](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ampl.PNG)<br>
-_Figure 10 représentant l'amplitude maximale des méandres_<br>
-
-L’amplitude maximale est représenté par le polygone violet. Pour une meilleure visualisation, les années 1945 et 2018 ont été représentées, mais les années 1979 et 2007 ont aussi été utilisées pour le tracé de l’amplitude maximale. 
+_Figure 10 représentant l'amplitude maximale des méandres. L’amplitude maximale est représenté par le polygone bleu._<br> 
 
 <h2 align="center">Fin du TD1!</h2>
 
