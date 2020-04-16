@@ -75,8 +75,10 @@ Grâce à cette superposition, il est possible de tracer le lit majeur en passan
 
 Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m maximum de différence. Ainsi, on peut voir dans le 2e tronçon, la couleur verte qui représente 197m et la couleur violet qui représente 198m qui sont dans le même lit majeur. 
 
-Pour valider le tracé du lit majeur, il est possible de se servir de l'outil 'Profile tool' sur QGIS de cette façon:
-1) Appuyer sur l'icone profile tool ![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/iconeprofile.PNG)<br>
+Pour valider le tracé du lit majeur, il est possible de se servir de l'outil 'Profile tool' sur QGIS. Cet outil est un plugin qu'il vous faudra ajouter à travers l'onglet **'Extension'**.
+
+L'outil est utlisé de cette façon:
+1) Appuyer sur l'icone Profile tool ![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/iconeprofile.PNG)<br>
 2) Tracer votre axe transversale à la rivière et appuyer 2x de suite pour arrêter le tracé
 3) Sélectionner le MNT
 4) Appuyer sur 'Add Layer'
