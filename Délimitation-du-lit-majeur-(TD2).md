@@ -66,11 +66,18 @@ Cette symbologie, simulant des courbes de niveau, permet à l’interprète de r
 ![Figure 7](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/Superposition%20du%20MNT%20et%20du%20MNP.png)<br>
 <b>Figure 7 - Représente la superposition du MNT et du MNP</b>
 
-Grâce à cette superposition, il est possible de tracer le lit majeur en passant en mode édition et refaire les mêmes étapes qu'au TD1 en ce qui concerne les aspects techniques pour le traçage. 
+Grâce à cette superposition, il est possible de tracer le lit majeur en passant en mode édition et refaire les mêmes étapes qu'au TD1 en ce qui concerne les aspects techniques pour le traçage. **Pour diviser en sections se servir des tronçons du TD1 pour ensuite commencer le tracé du lit majeur.** 
+1) Créer un fichier de type polygone <br>
+2) Commencer à tracer le polygone par tronçons <br>
+3) Le tracé se fait à l’œil nu<br>
+![Figure 8](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/litmajtrace.PNG)<br>
+<b>Figure 8 - Représente le tracé du lit majeur</b>
+
+Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m maximum de différence. Ainsi, on peut voir dans le 2e tronçon, la couleur verte qui représente 197m et la couleur violet qui représente 198m qui représentent le même lit majeur. 
 
 <b>Le résultat devrait ressembler à ceci:</b><br>
-![Figure 8](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/Resultat%20d%C3%A9limitation%20lit%20majeur.png)<br>
-<b>Figure 8 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
+![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/Resultat%20d%C3%A9limitation%20lit%20majeur.png)<br>
+<b>Figure 9 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
 
 
 
