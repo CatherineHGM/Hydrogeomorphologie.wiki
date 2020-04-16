@@ -63,14 +63,25 @@ En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comm
 6) Une fois la ligne créé faites un clic droit, ajouter un id et cliquer sur ‘OK’.
 
 Une fois tous les lignes créés, si vous n'êtes pas sûr du type de chenal alors utiliser l’indice de sinuosité de Brice. Pour chaque section noter le type de chenal (rectiligne, sinueux ou à méandre).
-1) Une fois la règle sélectionné, mesurer le talweg
-2) Procéder de la même façon pour la distance 
+1) Une fois la règle sélectionné, mesurer le talweg:<br>
+![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/longueur.PNG)<br>
+_Figure 5 représentant la mesure du talweg avec QGIS_
+2) Procéder de la même façon pour la distance à vol d'oiseau du talweg: <br>
+![Figure 11](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/apex.PNG)<br>
+_Figure 6 représentant la mesure du talweg à vol d'oiseau_
+3) Noter les mesures obtenues
+4) Dans cet exemple l'indice de sinuosité égale à (358.171/72.726 = 4.9). Donc c'est un méandre.
 
-Si 2 chenaux se suivent et sont du même type, utiliser le modèle de pente pour vous assurer qu'ils représentent un seul segment. Le résultat final devrait ressembler à ceci tout dépendamment de l’endroit étudié :<br>
-![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/troncons.PNG)<br>
-_Figure 5 représentant les tronçons qui divise la rivière_
+Vous pouvez même utiliser le modèle de pente pour vous assurer que votre segmentation est bonne:<br>
+![Figure 12](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/mod%C3%A8le.PNG)<br>
+_Figure 7 représentant le modèle de pente_
+La couleur bleu ciel(A) représentent une pente nulle : inclinaison de 0% à 3%. Le B représente une pente faible : inclinaison de 4% à 8%. On remarque que la rivière(segment en brun) se trouve dans la pente nulle.
 
-Les tronçons sont représentés en vert. À partir d’en haut à droite, le premier tronçons est un chenal sinueux suivies d’un chenal à méandre suivi d’un chenal sinueux suivi d’un chenal à méandre.
+ Le résultat final devrait ressembler à ceci tout dépendamment de l’endroit étudié :<br>
+![Figure 13](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/troncons.PNG)<br>
+_Figure 8 représentant les tronçons qui divise la rivière_
+
+**Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.**
 
 <h2 align="center">Axe principal des méandres<br>
 (Servez vous des fichiers vectorisés pour les années 1945 et 2018)<br>
@@ -81,8 +92,8 @@ Les années 1979 et 2007 ont été ajoutées</h2>
 3) Tracer l’axe principal des méandres.<br>
 
 **Le résultat devrait ressembler à ceci :**<br>
-![Figure 11](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_principal.PNG)<br>
-_Figure 6 représentant l'axe principal des méandres_<br>
+![Figure 14](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_principal.PNG)<br>
+_Figure 9 représentant l'axe principal des méandres_<br>
 Les lignes en pointillé représente l’axe principal. L’année 1945 est en jaune, 1979 en violet, 2007 en gris et 2018 en brun.
 
 <h2 align="center">Déterminer l’amplitude maximale</h2>
@@ -98,8 +109,8 @@ Les lignes en pointillé représente l’axe principal. L’année 1945 est en j
 9) Appuyer sur ‘Exécuter’.<br>
 
 Voici un exemple de résultat : <br>
-![Figure 12](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/amplitude%20maximale.PNG)<br>
-_Figure 7 représentant l'amplitude maximale des méandres_<br>
+![Figure 15](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/amplitude%20maximale.PNG)<br>
+_Figure 10 représentant l'amplitude maximale des méandres_<br>
 
 L’amplitude maximale est représenté par le polygone violet. Pour une meilleure visualisation, les années 1945 et 2018 ont été représentées, mais les années 1979 et 2007 ont aussi été utilisées pour le tracé de l’amplitude maximale. 
 
