@@ -1,7 +1,7 @@
 ### Espace de mobilité
 
 L’espace de mobilité de la rivière est une information d’importance pour être en mesure d’effectuer un aménagement du territoire cohérent avec la mobilité du cours d’eau. Cet espace représente l’emplacement occupé par le lit mineur de la rivière dans le temps. Pour ce faire, un historique de la mobilité doit être fait ce qui permettra d’identifier l’espace de mobilité et faire des projections sur les zones susceptibles aux mouvements dans le futur (Choné, 2013). La méthodologie se résume en cinq étapes :<br>
-(1) Choisir les données à utiliser pour l’historique(ces données devront être standardisées), <br> 
+(1) Choisir les données à utiliser pour l’historique (ces données devront être standardisées), <br> 
 (2) Vectoriser le lit mineur sur plusieurs années, <br>
 (3) Diviser la rivière en tronçons et valider par l’indice de Brice, <br> 
 (4) Tracer l’axe principal des méandres, <br>
