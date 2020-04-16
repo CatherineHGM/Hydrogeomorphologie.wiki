@@ -20,6 +20,7 @@ Ajouter le MNT et le MNP sur QGIS:
 <b>Figure 2 - Représente les choix pour la symbologie<b>
 
 <b>Appliquons une symbologie au MNT pour mieux distinguer les différentes élévations: </b>
+
 1) Faites un clic droit sur la couche raster de 'MNT'<br>
 2) Cliquer sur 'Propriétés...'<br>
 3) Cliquer sur l'onglet 'Symbologie' situé à gauche<br>
@@ -27,6 +28,7 @@ Ajouter le MNT et le MNP sur QGIS:
 5) Cliquer sur 'Classer'   
 
 <b>Votre résultat devrait s'approcher de celui-ci:</b> <br>
+
 ![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/MNT_symbologie.png)<br>
 <b>Figure 3 - Représente la symbologie de la couche de MNT<b>
 
@@ -47,6 +49,7 @@ Cette symbologie, simulant des courbes de niveau, permet à l’interprète de r
 5) Cliquer sur 'OK' 
 
 <b>Le résultat devrait s'approcher de celui-ci:</b><br>
+
 ![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TP2_lit_majeur%20(copie)_MNP_symbologie%20(1).png)<br>
 <b>Figure 5 - Représente le résultat de la symbologie du MNP<b>
 
@@ -63,6 +66,7 @@ Cette symbologie, simulant des courbes de niveau, permet à l’interprète de r
 5) Cliquer sur 'OK'
 
 <b>Le résultat devrait s'approcher de celui-ci:</b><br>
+
 ![Figure 7](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/Superposition%20du%20MNT%20et%20du%20MNP.png)<br>
 <b>Figure 7 - Représente la superposition du MNT et du MNP</b>
 
@@ -77,7 +81,7 @@ Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m
 
 Pour valider le tracé du lit majeur, il est possible de se servir de l'outil 'Profile tool' sur QGIS. Cet outil est un plugin qu'il vous faudra ajouter à travers l'onglet **'Extension'**.
 
-L'outil est utlisé de cette façon:
+L'outil est utilisé de cette façon:
 1) Appuyer sur l'icone Profile tool ![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/iconeprofile.PNG)<br>
 2) Tracer votre axe transversale à la rivière et appuyer 2x de suite pour arrêter le tracé
 3) Sélectionner le MNT
@@ -89,6 +93,7 @@ L'outil est utlisé de cette façon:
 
 
 <b>Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:</b><br>
+
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/limaj.PNG)<br>
 <b>Figure 10 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
 
