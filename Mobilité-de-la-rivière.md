@@ -65,8 +65,8 @@ En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comm
 Une fois tous les lignes créés, si vous n'êtes pas sûr du type de chenal alors utiliser l’indice de sinuosité de Brice. Pour chaque section noter le type de chenal (rectiligne, sinueux ou à méandre).
 
 Si 2 chenaux se suivent et sont du même type, utiliser le modèle de pente pour vous assurer qu'ils représentent un seul segment. Le résultat final devrait ressembler à ceci tout dépendamment de l’endroit étudié :<br>
-![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/tronconsimg.PNG)<br>
-_Figure 5 représentant les tronçons qui divise la rivière selon le type de chenal_
+![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/troncons.PNG)<br>
+_Figure 5 représentant les tronçons qui divise la rivière_
 
 Les tronçons sont représentés en vert. À partir d’en haut à droite, le premier tronçons est un chenal sinueux suivies d’un chenal à méandre suivi d’un chenal sinueux suivi d’un chenal à méandre.
 
