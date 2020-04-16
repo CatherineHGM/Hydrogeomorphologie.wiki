@@ -1,6 +1,5 @@
-<h1 align="center">Déterminer l’amplitude maximale</h1>
-
-**Note que nous utlisons la vresion QGIS 3.4**
+<h1 align="center">Déterminer l’amplitude maximale
+**Noter que nous utilisons la version QGIS 3.4**</h1>
 
 **1-Numérisation du lit de la rivière pour les années 1945 et 2018**
 
