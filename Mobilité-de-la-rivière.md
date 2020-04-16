@@ -25,7 +25,6 @@ https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Doc
 En voici un exemple:<br>
 
 ![Figure 2](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/r%C3%A9solution.PNG)
-https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/r%C3%A9solution.PNG
 **Figure 2 montrant comment accéder à la résolution d'un Raster à partir de QGIS**<br>
 
 1) Faites un clic droit sur l'image et sélectionner Propriétés...
