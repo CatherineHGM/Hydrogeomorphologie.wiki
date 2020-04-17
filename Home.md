@@ -1,4 +1,4 @@
-# AQUATHICK  
+
 # Nature du projet
 
 Entre les années ’30 et ’70, un effort important a été fait au Québec pour « linéariser » les cours d’eau
