@@ -1,11 +1,13 @@
 <p align="center">
 <img width= 700 height = 600 src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TD2%20(2).jpg"><br>
 </p>
+<h2 align="center">Manipulations (Noter que nous utilisons la version QGIS 3.4)</h2>
 
 Cliquer sur le lien suivant:
-https://usherbrooke-my.sharepoint.com/:u:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD2.zip?csf=1&web=1&e=2xCif7
 
-**Télécharger les deux fichiers .tif**
+https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%232?csf=1&web=1&e=IRAOVg <br>
+
+**Télécharger les deux fichiers .tif dans le dossier _Modele numérique_**
 
 Ajouter le MNT et le MNP sur QGIS:
 
@@ -16,8 +18,9 @@ Ajouter le MNT et le MNP sur QGIS:
 ![Figure 1](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutmnpmnt.PNG)
 **Figure 1 - Représente l'ajout de MNT et MNP à partir de QGIS**<br>
 
----
-<h2 align="center">Commençons avec le MNT</h2>
+<p align="center">
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/MNT.JPG">
+</p>
 
 ![Figure 2](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/MNT_tableau_symbologie.PNG)<br>
 
@@ -39,7 +42,9 @@ Ajouter le MNT et le MNP sur QGIS:
 Cette symbologie, simulant des courbes de niveau, permet à l’interprète de rapidement identifier les changements brusques d’élévation. Ces changements sont représentés par une succession de plusieurs couleurs sur un court intervalle, visible sur la figure. Dans ces cas précis, on parle de terrasse. La discrimination de ces terrasses permet une première délimitation grossière du lit majeur. On remarque également, en périphérie de la rivière, des zones aux couleurs homogènes. Ces zones ont donc des élévations similaires et sont donc liées au lit majeur.
 
 ---
-<h2 align="center">Créer une symbologie pour le MNP</h2>
+<p align="center">
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/MNP.JPG">
+</p>
 
 ![Figure 4](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/MNP_tableau_symb.PNG)<br>
 <b>Figure 4 - Représente la mise en place de la symbologie du MNP<b>
@@ -58,7 +63,9 @@ Cette symbologie, simulant des courbes de niveau, permet à l’interprète de r
 <b>Figure 5 - Représente le résultat de la symbologie du MNP<b>
 
 ---
-<h2 align="center">Superposition des modèles et délimitation du lit majeur</h2>
+<p align="center">
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/delimitlitmajeur.JPG"><br>
+</p>
 
 ![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/opacit%C3%A9%20MNT.PNG)<br>
 <b>Figure 6 - Représente le réglage de l'opacité</b>
@@ -83,6 +90,10 @@ Grâce à cette superposition, il est possible de tracer le lit majeur en passan
 
 Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m maximum de différence. Ainsi, on peut voir dans le 2e tronçon, la couleur verte qui représente 197m et la couleur violet qui représente 198m qui sont dans le même lit majeur. 
 
+<p align="center">
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/validationlitmajeur.JPG">
+</p>
+
 Pour valider le tracé du lit majeur, il est possible de se servir de l'outil 'Profile tool' sur QGIS. Cet outil est un plugin qu'il vous faudra ajouter à travers l'onglet **'Extension'**.
 
 L'outil est utilisé de cette façon:
@@ -95,7 +106,7 @@ L'outil est utilisé de cette façon:
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/profiletool.PNG)<br>
 <b>Figure 9 - Représente l'outil Profil Tool</b>
 
-**Remarquez le creux dans le graphique, il représente le lit de la rivière. La plupart du graphique varie entre 198.5m et 199.5m. Par contre, aux extrémités du graphique, la pente monte soudainement. En général, cela constitue un bon indice pour mettre en place les frontières du lit majeur. Donc, on s'en sert pour valider nos tracé du lit majeur.**
+_Remarquez le creux dans le graphique, il représente le lit de la rivière. La plupart du graphique varie entre 198.5m et 199.5m. Par contre, aux extrémités du graphique, la pente monte soudainement. En général, cela constitue un bon indice pour mettre en place les frontières du lit majeur. Donc, on s'en sert pour valider nos tracé du lit majeur._
 
 
 Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
@@ -103,7 +114,10 @@ Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/limaj.PNG)<br>
 <b>Figure 10 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
 
+Les résultats sont disponible sur:
+https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%232?csf=1&web=1&e=sx0n1N
 
+**Télécharger le fichier qui se trouve dans le dossier _'Résultats'_.**
 
 
    
