@@ -12,6 +12,9 @@ https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Doc
 3)175_4991_2018.tif <br>
 4)A9430_24_1945.tif
 
+Le fichier de **pente** est disponible à l'adresse suivante: ftp://transfert.mffp.gouv.qc.ca/Public/Diffusion/DonneeGratuite/Foret/DONNEES_FOR_ECO_SUD/Classes_pente/31H/
+Le fichier s'appelle => **Pente_31H_GDB.zip**. Se servir de la colonne 'CL_PENT' pour les classes de pente.
+
 **Ajouter ces fichiers sur QGIS:**<br>
 
 ![Figure 1](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/menu%20ajout.PNG)
