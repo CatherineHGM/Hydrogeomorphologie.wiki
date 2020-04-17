@@ -1,4 +1,6 @@
-# Méthode HGM
+# Table des matières
+
+### Méthode HGM
 
 * [Accueil](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki)
 * [Objectifs du projet](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Objectifs-du-projet)
@@ -7,7 +9,7 @@
 * [Géomorphologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/G%C3%A9morphologie) 
 * [Description de la méthode](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Description-de-la-m%C3%A9thode)
 
-# MATÉRIEL ET MÉTHODE
+### MATÉRIEL ET MÉTHODE
 * [Théorie sur la mobilité de la rivière](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Th%C3%A9orie-sur-la-mobilit%C3%A9-de-la-rivi%C3%A8re)
 * [Mobilité de la rivière (TD1)](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Mobilit%C3%A9-de-la-rivi%C3%A8re)
 * [Théorie sur la délimitation du lit majeur](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/D%C3%A9termination-du-lit-majeur)
