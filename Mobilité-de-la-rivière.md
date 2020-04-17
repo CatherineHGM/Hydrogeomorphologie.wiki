@@ -5,7 +5,7 @@
 </p>
 
 <h2 align="center">Manipulations</h2>
-<h2 align="center">Noter que nous utilisons la version QGIS 3.4</h2>
+<h3 align="center">Noter que nous utilisons la version QGIS 3.4</h3>
 
 **1-Numérisation du lit de la rivière pour les années 1945 et 2018**
 
