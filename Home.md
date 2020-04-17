@@ -35,6 +35,8 @@ s’appliquer sur la rivière Tomifobia en Estrie pour mieux appuyer les partena
 Memphrémagog) à proposer des solutions adaptées à la dynamique de la rivière. 
 
 ### Références
+Anctil, F. and Rousselle, J. and Lauzon, N.(2012). Hydrologie: Cheminements de l'eau, Presses internationales Polytechnique. 391p.  
+
 Ballais, J.L., Chave, S., Dupont, N., Masson, É. et Penven, M.J., 2011, La méthode hydrogéomorphologique de détermination 
 des zones inondables, Physio-Géo, collection “Ouvrages”, téléchargé, volume 2, p. 2010.
 
