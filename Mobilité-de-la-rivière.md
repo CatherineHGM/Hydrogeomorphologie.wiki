@@ -8,7 +8,7 @@
 Cliquer sur l’adresse suivante :
 https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%231?csf=1&web=1&e=8JcDZa
 
-**Télécharger les fichiers :**<br>
+**Télécharger les fichiers suivants dans le dossier Photos aerienne:**<br>
 1)175_4987_2018.tif <br>
 2)175_4989_2018.tif <br>
 3)175_4991_2018.tif <br>
@@ -130,6 +130,11 @@ _Figure 10 représentant l'amplitude maximale des méandres. L’amplitude maxim
 
 <h2 align="center">Fin du TD1!</h2>
 
+### Si vous voulez les résultats
+Cliquer sur l’adresse suivante :
+https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%231?csf=1&web=1&e=8JcDZa
+
+**Télécharger tous les fichiers dans le dossier Résultats**
 
 
 
