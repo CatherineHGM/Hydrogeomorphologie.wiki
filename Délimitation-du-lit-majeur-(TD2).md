@@ -91,8 +91,10 @@ L'outil est utilisé de cette façon:
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/profiletool.PNG)<br>
 <b>Figure 9 - Représente l'outil Profil Tool</b>
 
+**Remarquez le creux dans le graphique, il représente le lit de la rivière. La plupart du graphique varie entre 198.5m et 199.5m. Par contre, aux extrémités du graphique, la pente monte soudainement. En général, cela constitue un bon indice pour mettre en place les frontières du lit majeur. Donc, on s'en sert pour valider nos tracé du lit majeur.**
 
-<b>Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:</b><br>
+
+Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
 
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/limaj.PNG)<br>
 <b>Figure 10 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
