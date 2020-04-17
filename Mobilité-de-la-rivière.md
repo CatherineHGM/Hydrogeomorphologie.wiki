@@ -6,7 +6,7 @@
 <h3 align="center">Manipulations (Noter que nous utilisons la version QGIS 3.4)</h3>
 
 Cliquer sur l’adresse suivante :
-https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Documents/TP1_mobilitee?csf=1&e=Ogravx
+https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%231?csf=1&web=1&e=8JcDZa
 
 **Télécharger les fichiers :**<br>
 1)175_4987_2018.tif <br>
