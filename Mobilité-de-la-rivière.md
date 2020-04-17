@@ -1,13 +1,9 @@
-<h1 align="center">Déterminer l’amplitude maximale</h1>
-
 <p align="center">
   <img width="600" height="500" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TD1_etapes.jpg">
 </p>
 
-<h2 align="center">Manipulations</h2>
-<h3 align="center">Noter que nous utilisons la version QGIS 3.4</h3>
-
-**Numérisation du lit de la rivière pour les années 1945 et 2018**
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/Vectorisation1.jpg">
+<h3 align="center">Manipulations (Noter que nous utilisons la version QGIS 3.4)</h3>
 
 Cliquer sur l’adresse suivante :
 https://usherbrooke-my.sharepoint.com/:f:/r/personal/biaj1701_usherbrooke_ca/Documents/TP1_mobilitee?csf=1&e=Ogravx
@@ -23,7 +19,7 @@ Le fichier s'appelle => **Pente_31H_GDB.zip**. Se servir de la colonne 'CL_PENT'
 
 **Ajouter ces fichiers sur QGIS:**<br>
 
-![Figure 1](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/menu%20ajout.PNG)
+<img width="800" height="500" src=https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/menu%20ajout.PNG><br>
 _Figure 1 représentant l'ajout de fichier à partir de QGIS_
 
 1) Cliquer sur l’onglet ‘Couche’ situé en haut à gauche <br>
@@ -57,12 +53,14 @@ _Figure 3 représentant la création d'une nouvelle couche Shapefile_<br>
 **N’oubliez pas de sauvegarder votre édition avec l’outil ‘Enregistrer les modifications de la couche’![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘Édition’ en cliquant sur ‘Basculer en mode édition’.**
 
 Dépendemment de la longueur que vous choisissez de vectoriser, le résultat devrait ressembler à ceci :<br>
-![Figure 7](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/resultat_vecto.PNG)<br>
+
+<img width="500" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/resultat_vecto.PNG"><br>
 _Figure 4 représentant un exemple de vectorisation_
 
 En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comment le lit de la rivière à changé entre ces années.
 
-<h2 align="center">Division de la rivière en tronçons<br> (Faites la division des tronçons sur l’année la plus récente)</h2>
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/tronc.jpg">
+<h2 align="center">(Faites la division des tronçons sur l’année la plus récente)</h2>
 
 1) Créer un fichier shapefile grâce à l’outil ![Figure 8](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutshapefile.PNG)  ‘Nouvelle couche shapefile’;
 2) Ce menu apparaît et il vous faut créer un shapefile ‘Ligne’ en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé;
@@ -71,30 +69,38 @@ En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comm
 5) Cliquer sur ‘Ajouter une entité linéaire’ ![Figure 9](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/entite%20lineaire.PNG) situé dans le menu en haut et tracer la ligne de sorte à diviser la rivière de sorte à utiliser l’indice de Brice;
 6) Une fois la ligne créé faites un clic droit, ajouter un id et cliquer sur ‘OK’.
 
+Le résultat final devrait ressembler à ceci tout dépendamment de l’endroit étudié :<br>
+
+![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/troncons.PNG)<br>
+
+_Figure 5 représentant les tronçons qui divise la rivière_
+
 Une fois tous les lignes créés, si vous n'êtes pas sûr du type de chenal alors utiliser l’indice de sinuosité de Brice. Pour chaque section noter le type de chenal (rectiligne, sinueux ou à méandre).
 1) Une fois la règle sélectionné, mesurer le talweg:<br>
-![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/longueur.PNG)<br>
-_Figure 5 représentant la mesure du talweg avec QGIS_
+
+<img width="700" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/longueur.PNG"><br>
+
+_Figure 6 représentant la mesure du talweg avec QGIS_
 2) Procéder de la même façon pour la distance à vol d'oiseau du talweg: <br>
-![Figure 11](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/apex.PNG)<br>
-_Figure 6 représentant la mesure du talweg à vol d'oiseau_
+
+<img width="700" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/apex.PNG"><br>
+
+_Figure 7 représentant la mesure du talweg à vol d'oiseau_
 3) Noter les mesures obtenues
 4) Dans cet exemple l'indice de sinuosité égale à (358.171/72.726 = 4.9). Donc c'est un méandre.
 
 Vous pouvez même utiliser le modèle de pente pour vous assurer que votre segmentation est bonne:<br>
-![Figure 12](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/mod%C3%A8le.PNG)<br>
-_Figure 7 représentant le modèle de pente_
-La couleur bleu ciel(A) représentent une pente nulle : inclinaison de 0% à 3%. Le B représente une pente faible : inclinaison de 4% à 8%. On remarque que la rivière(segment en brun) se trouve dans la pente nulle.
 
- Le résultat final devrait ressembler à ceci tout dépendamment de l’endroit étudié :<br>
-![Figure 13](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/troncons.PNG)<br>
-_Figure 8 représentant les tronçons qui divise la rivière_
+<img width="700" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/mod%C3%A8le.PNG"><br>
+
+_Figure 8 représentant le modèle de pente_
+La couleur bleu ciel(A) représentent une pente nulle : inclinaison de 0% à 3%. Le B représente une pente faible : inclinaison de 4% à 8%. On remarque que la rivière(segment en brun) se trouve dans la pente nulle.
 
 **Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.**
 
-<h2 align="center">Axe principal des méandres<br>
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/meandre.jpg">
 (Servez vous des fichiers vectorisés pour les années 1945 et 2018)<br>
-Les années 1979 et 2007 ont été ajoutées</h2>
+Les années 1979 et 2007 ont été ajoutées pour l'exemple</h2>
 
 1) Une fois tous les lits mineur en vue sur la carte, créer un Shapefile ‘Ligne’; <br>
 2) Procéder de la même façon qu’a l’étape précédente pour tracer votre axe; <br>
@@ -105,7 +111,8 @@ Les années 1979 et 2007 ont été ajoutées</h2>
 _Figure 9 représentant l'axe principal des méandres_<br>
 Les lignes en pointillé représente l’axe principal. L’année 1945 est en jaune, 1979 en violet, 2007 en gris et 2018 en brun.
 
-<h2 align="center">Déterminer l’amplitude maximale</h2>
+<img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/amplitude.jpg">
+
 1) Créer une entité polygonale; <br>
 2) Tracer le polygone en prenant le maximum d’amplitude des 4 années étudiées pour chaque tronçon; <br>
 <h4 align="center">Une fois le polygone obtenu rajouter 5 m pour combler l’erreur dû au géoréferencement</h4>
