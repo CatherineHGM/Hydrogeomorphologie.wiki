@@ -1,3 +1,7 @@
+<p align="center">
+<img width= 700 height = 600 src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TD2%20(1).jpg"><br>
+</p>
+
 Cliquer sur le lien suivant:
 https://usherbrooke-my.sharepoint.com/:u:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD2.zip?csf=1&web=1&e=2xCif7
 
