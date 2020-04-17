@@ -15,12 +15,10 @@ Figure 1 : Cycle hydrologique tiré de Anctil, et al., (2005, p.02).
 ### 1.2 Bassin versant : 
 Le bassin versant désigne l’espace géographique drainé par un cours d’eau principal et des cours d’eau secondaires. Les eaux de pluie qui tombent sur ce territoire convergent vers un même point de sortie de l’amont vers l’aval appelé exutoire (Larocque, 2019). Il existe des bassins versants hydrologiques ou topographiques et des bassins versants hydrogéologiques. Le premier est délimité par des crêtes topographiques séparant les différents cours d’eau appelée lignes de partage des eaux. Le second quant à lui est délimité par des crêtes piézométriques (hauteur de l’eau dans le sol) (Gangbazo, 2011). 
 
-En plus de ces caractéristiques physiques, la végétation et l’occupation des sols jouent aussi un rôle dans le processus d’écoulement des cours d’eau de surface terrestre vers le bassin versant. En effet lors d’une averse, une partie de l’eau est retenue par les feuilles d’une végétation en fonction de sa densité, ce qui ralentit le ruissellement (Champoux, et al, 1998). À l’opposé, un sol nu, cultivé et urbanisé favorise un ruissellement très rapide causant ainsi une montée significative des débits d’un cours d’eau lors d’une crue.   
-
 ### 1.1.3 Dynamique de l’eau : 
 La dynamique d’un cours d’eau fait référence à sa géomorphologie et du fonctionnement dans son parcours. L’érosion et la sédimentation sont les deux facteurs principaux à prendre en compte pour caractériser et comprendre la dynamique des cours d’eau.  
 
-L’érosion est le mécanisme par lequel les matériaux du sol sont détachés et emporter de leur point d’origine vers un autre point (Clément, 2009). Il peut s’agir d’une érosion du sol ou de l’érosion des berges. Le premier se produit à la surface de la Terre. Les matériaux arrachés sont par la suite conduits vers les cours d’eau par ruissellement. Le deuxième se produit auprès des bordures des cours d’eau. Les éléments responsables de ces transports érosifs sont le vent, le ruissellement et la pente.  
+L’érosion est le mécanisme par lequel les matériaux du sol sont détachés et emporter de leur point d’origine vers un autre point (Clément, 2004). Il peut s’agir d’une érosion du sol ou de l’érosion des berges. Le premier se produit à la surface de la Terre. Les matériaux arrachés sont par la suite conduits vers les cours d’eau par ruissellement. Le deuxième se produit auprès des bordures des cours d’eau. Les éléments responsables de ces transports érosifs sont le vent, le ruissellement et la pente.  
 
 L’érosion provoquée par le ruissellement de l’eau est appelée érosion hydrique. Lorsque la pente est forte, la vitesse de ruissellement de l’eau augmente et par conséquent, elle peut arracher les particules du sol et accélère ainsi l’érosion. Dans le cas des pentes faibles, l’érosion hydrique est plus lente. Les particules décapées peuvent alors se déposer sous forme de sédiments.  
 
@@ -31,6 +29,8 @@ Les activités anthropiques sont l’un des principaux facteurs qui influencent 
 
 ### Références
 Anctil, F. and Rousselle, J. and Lauzon, N.(2012). Hydrologie: Cheminements de l'eau, Presses internationales Polytechnique. 391p.
+
+Clément, V., 2004. Méthodes de contrôle de l’érosion, guide pratique. Biofilia inc. 2004
 
 Gangbazo, G. (2011). Guide pour l’élaboration d’un plan directeur de l’eau : un manuel pour assister  les  organismes  de  bassin  versant  du  Québec  dans  la  planification  de  la  gestion  intégrée  des  ressources en eau. Québec, Québec : ministère du Développement durable, de l’Environnement et  des Parcs. 
 
