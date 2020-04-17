@@ -41,5 +41,4 @@ des zones inondables, Physio-Géo, collection “Ouvrages”, téléchargé, vol
 Besnard, C., 2016, Application et développement de l’approche hydrogéomorphologique aux plaines alluviales du Québec 
 méridional, Thèse de doctorat, Université du Québec à Rimouski.
 
-Buffin-Bélanger, Thomas et al., La cartographie des zones inondables par l'approche hydrogéomorphologique (HGM), UQAR, 
-Sécurité publique, Québec. consulté en ligne le 17 avril 2020 https://www.securitepublique.gouv.qc.ca/fileadmin/Documents/securite_civile/colloques/2016/buffin-belanger.pdf
+Buffin-Bélanger, Thomas et al.,(2016). La cartographie des zones inondables par l'approche hydrogéomorphologique (HGM), UQAR, Sécurité publique, Québec. consulté en ligne le 17 avril 2020 https://www.securitepublique.gouv.qc.ca/fileadmin/Documents/securite_civile/colloques/2016/buffin-belanger.pdf
