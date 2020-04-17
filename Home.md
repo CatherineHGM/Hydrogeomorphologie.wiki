@@ -17,7 +17,7 @@ _Vidéo 1 - Représente les dangers de la linéarisation des cours d'eau_
 _Figure 1 - Représente les bases de la méthode HGM._
 
 La méthode HGM n'utilise pas un, mais plusieurs domaines pour arriver à ses fins. C'est cet aspect qui en fait une méthode très intéressante pour identifier les zones d'inondation plus précisément.
-Elle utilise la caractérisation des lits morphologiques. La figure 2 donne un exemple des différents lits que l'on retrouve dans une rivière. Ensuite, avec l'avenue du LIDAR, les méthodes se sont développées et comme on le voit à la figure 3 on est capable d'identifier les traces d'inondations en faisant ressortir les différents lits morphologiques.Elle utilise la photo interprétation pour identifier les lits des cours d'eau mais aussi pour classifier le sol et rendre compte de sa vulnérabilité.<br>
+Elle utilise la caractérisation des lits morphologiques. La figure 2 donne un exemple des différents lits que l'on retrouve dans une rivière. Ensuite, avec l'avenue du LIDAR, les méthodes se sont développées et comme on le voit à la figure 3 on est capable d'identifier les traces d'inondations en faisant ressortir les différents lits morphologiques. Elle utilise la photo interprétation pour identifier les lits des cours d'eau mais aussi pour classifier le sol et rendre compte de sa vulnérabilité.<br>
 
 ![Lits morphologiques](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/photo1siteattrayant.PNG)<br>
 
@@ -25,7 +25,7 @@ _Figure 2 - Les différentes caractéristiques présentes dans une rivière._ <b
 
 ![LIDAR](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/LIDARriv.PNG)<br>
 
-_Figure 3 - Représente les traces d'inondation identifiées grâce au LIDAR(Image tiré de Buffin-Bélanger)_
+_Figure 3 - Représente les traces d'inondation identifiées grâce au LIDAR (Image tiré de Buffin-Bélanger)_
 
 Cette nouvelle perspective prend de l’ampleur. C’est pourquoi dans le cadre d’un projet APP, nous désirons la formaliser à l’aide des documents présentement disponibles, mais qui demandent une synthèse. Ce travail de vulgarisation de la théorie HGM permettra une intégration dans le cadre de cours en géomatique en plus de devenir un point de contact pour ceux
 qui veulent mieux comprendre ces principes.
