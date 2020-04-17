@@ -1,6 +1,8 @@
 <h1 align="center">Déterminer l’amplitude maximale</h1>
 <h2 align="center">Noter que nous utilisons la version QGIS 3.4</h2>
 
+<img align="center" width="600" height="500" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TD1_etapes.jpg"> <br>
+
 **1-Numérisation du lit de la rivière pour les années 1945 et 2018**
 
 Cliquer sur l’adresse suivante :
