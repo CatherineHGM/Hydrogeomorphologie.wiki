@@ -1,6 +1,8 @@
 <h1 align="center">Déterminer l’amplitude maximale</h1>
 
-<img align="center" width="600" height="500" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TD1_etapes.jpg"> <br>
+<p align="center">
+  <img width="600" height="500" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/TD1_etapes.jpg">
+</p>
 
 <h2 align="center">Manipulations</h2>
 <h2 align="center">Noter que nous utilisons la version QGIS 3.4</h2>
