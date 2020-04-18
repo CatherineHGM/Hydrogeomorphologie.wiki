@@ -128,7 +128,10 @@ Voici un exemple de résultat : <br>
 ![Figure 15](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ampl.PNG)<br>
 _Figure 10 représentant l'amplitude maximale des méandres. L’amplitude maximale est représenté par le polygone bleu._<br> 
 
-<h2 align="center">Fin du TD1!</h2>
+<h3 align="center">Fin du TD1!!</h3>
+
+***
+
 
 ### Si vous voulez les résultats
 Cliquer sur l’adresse suivante :
