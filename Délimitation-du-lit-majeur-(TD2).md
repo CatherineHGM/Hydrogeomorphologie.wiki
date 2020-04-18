@@ -114,6 +114,11 @@ Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/limaj.PNG)<br>
 <b>Figure 10 - Résultat de la délimitation du lit majeur (en rouge) sur la zone de test. L’arrière-plan utilisé pour cette figure sont les orthophotos de 2018.</b>
 
+<h3 align="center">Fin du TD2!!</h3>
+
+***
+
+
 Les résultats sont disponible sur:
 https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%232?csf=1&web=1&e=sx0n1N
 
