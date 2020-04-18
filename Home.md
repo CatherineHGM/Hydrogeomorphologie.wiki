@@ -21,7 +21,7 @@ Elle utilise la caractérisation des lits morphologiques. La figure 2 donne un e
 
 ![Lits morphologiques](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/photo1siteattrayant.PNG)<br>
 
-_Figure 2 - Les différentes caractéristiques présentes dans une rivière, tirée de (Ballais et al.,2011)._ <br>
+_Figure 2 - Les différentes caractéristiques présentes dans une rivière, tirée de (Ballais et al., 2011)._ <br>
 
 ![LIDAR](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/LIDARriv.PNG)<br>
 
