@@ -21,11 +21,11 @@ Elle utilise la caractérisation des lits morphologiques. La figure 2 donne un e
 
 ![Lits morphologiques](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/photo1siteattrayant.PNG)<br>
 
-_Figure 2 - Les différentes caractéristiques présentes dans une rivière._ <br>
+_Figure 2 - Les différentes caractéristiques présentes dans une rivière, tirée de (Ballais et al.,2011)_ <br>
 
 ![LIDAR](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/LIDARriv.PNG)<br>
 
-_Figure 3 - Représente les traces d'inondation identifiées grâce au LIDAR (Image tiré de Buffin-Bélanger)_
+_Figure 3 - Représente les traces d'inondation identifiées grâce au LIDAR, tirée de (Buffin-Bélanger, 2016)_
 
 Cette nouvelle perspective prend de l’ampleur. C’est pourquoi dans le cadre d’un projet APP, nous désirons la formaliser à l’aide des documents présentement disponibles, mais qui demandent une synthèse. Ce travail de vulgarisation de la théorie HGM permettra une intégration dans le cadre de cours en géomatique en plus de devenir un point de contact pour ceux
 qui veulent mieux comprendre ces principes.
