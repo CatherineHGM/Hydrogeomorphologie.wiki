@@ -137,7 +137,7 @@ _Figure 10 représentant l'amplitude maximale des méandres. L’amplitude maxim
 Cliquer sur l’adresse suivante :
 https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%231?csf=1&web=1&e=8JcDZa
 
-**Télécharger tous les fichiers dans le dossier Résultats**
+**Télécharger tous les fichiers dans le dossier 'Résultats'.**
 
 
 
