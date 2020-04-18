@@ -5,7 +5,7 @@
 
 Cliquer sur le lien suivant:
 
-https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%232?csf=1&web=1&e=IRAOVg <br>
+https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0 <br>
 
 **Télécharger les deux fichiers .tif dans le dossier _Modele numérique_**
 
@@ -120,7 +120,7 @@ Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
 
 
 Les résultats sont disponible sur:
-https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%232?csf=1&web=1&e=sx0n1N
+https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0
 
 **Télécharger le fichier qui se trouve dans le dossier _'Résultats'_.**
 
