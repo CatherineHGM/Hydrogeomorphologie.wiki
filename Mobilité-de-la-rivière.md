@@ -6,7 +6,7 @@
 <h3 align="center">Manipulations (Noter que nous utilisons la version QGIS 3.4)</h3>
 
 Cliquer sur l’adresse suivante :
-https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%231?csf=1&web=1&e=8JcDZa
+https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0
 
 **Télécharger les fichiers suivants dans le dossier Photos aerienne:**<br>
 1)175_4987_2018.tif <br>
@@ -135,7 +135,7 @@ _Figure 10 représentant l'amplitude maximale des méandres. L’amplitude maxim
 
 ### Si vous voulez les résultats
 Cliquer sur l’adresse suivante :
-https://usherbrooke-my.sharepoint.com/:f:/r/personal/bagt2301_usherbrooke_ca/Documents/Travaux%20dirig%C3%A9s/TD%231?csf=1&web=1&e=8JcDZa
+https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0
 
 **Télécharger tous les fichiers dans le dossier 'Résultats'.**
 
