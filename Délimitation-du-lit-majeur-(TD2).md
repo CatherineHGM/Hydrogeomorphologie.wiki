@@ -6,7 +6,7 @@
 Cliquer sur le lien suivant:
 
 https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0 <br>
-
+**Aller dans le dossier 'TD#2'**<br>
 **Télécharger les deux fichiers .tif dans le dossier _Modele numérique_**
 
 Ajouter le MNT et le MNP sur QGIS:
@@ -122,6 +122,7 @@ Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
 Les résultats sont disponible sur:
 https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0
 
+**Aller dans le dossier 'TD#2'**<br>
 **Télécharger le fichier qui se trouve dans le dossier _'Résultats'_.**
 
 
