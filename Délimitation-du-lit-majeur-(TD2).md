@@ -4,8 +4,8 @@
 <h2 align="center">Manipulations (Noter que nous utilisons la version QGIS 3.4)</h2>
 
 Cliquer sur le lien suivant:
-
 https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq89uwRXEZEuVFr9v8dcEoB9GZjrfVGy6qQD-jZsqkLIA?e=Mcg1y0 <br>
+
 **Aller dans le dossier 'TD#2'**<br>
 **Télécharger les deux fichiers .tif dans le dossier _Modele numérique_**
 
