@@ -91,7 +91,7 @@ _Figure 7 représentant la mesure du talweg à vol d'oiseau_
 4) Dans cet exemple l'indice de sinuosité égale à (358.171/72.726 = 4.9). Donc c'est un méandre.
 
 <h2>Vous pouvez même utiliser le MNT pour vous assurer que votre segmentation est bonne
-Une vidéo youtube a été créé dans le but de vous aider à mieux comprendre l'outil: https://youtu.be/Tg3eSNAiVg0</h2><br>
+Une vidéo youtube a été créé dans le but de vous aider à mieux comprendre l'outil:</h2> https://youtu.be/Tg3eSNAiVg0<br>
 
 **Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.**
 
