@@ -91,11 +91,8 @@ _Figure 7 représentant la mesure du talweg à vol d'oiseau_
 4) Dans cet exemple l'indice de sinuosité égale à (358.171/72.726 = 4.9). Donc c'est un méandre.
 
 Vous pouvez même utiliser le MNT pour vous assurer que votre segmentation est bonne:<br>
-
-<img width="700" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/mod%C3%A8le.PNG"><br>
-
-_Figure 8 représentant le modèle de pente_
-La couleur bleu ciel(A) représentent une pente nulle : inclinaison de 0% à 3%. Le B représente une pente faible : inclinaison de 4% à 8%. On remarque que la rivière(segment en brun) se trouve dans la pente nulle.
+Une vidéo youtube a été créé dans le but de vous aider à mieux comprendre l'outil:<br>
+https://youtu.be/Tg3eSNAiVg0
 
 **Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.**
 
