@@ -90,7 +90,9 @@ _Figure 7 représentant la mesure du talweg à vol d'oiseau_
 
 <h2 align="center">Vous pouvez même utiliser le MNT pour vous assurer que votre segmentation est bonne.
 Une vidéo youtube a été créé dans le but de vous aider à mieux comprendre le processus de validation grâce au MNT:</h2> 
+
 [![](http://img.youtube.com/vi/Tg3eSNAiVg0/0.jpg)](http://www.youtube.com/watch?v=Tg3eSNAiVg0 "Tutoriel")
+
 <h4 align="center">Disponible en 720p!!</h4>
 
 **Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.**
