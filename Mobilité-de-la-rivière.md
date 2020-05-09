@@ -110,6 +110,10 @@ Les années 1979 et 2007 ont été ajoutées pour l'exemple</h2>
 _Figure 9 représentant l'axe principal des méandres_<br>
 Les lignes en pointillé représente l’axe principal. L’année 1945 est en jaune, 1979 en violet, 2007 en gris et 2018 en brun.
 
+<h3 align"center">Si vous voulez aller plus loin et tracer l'axe principal de façon automatique voici une vidéo pour vous aider dans cette tâche.</h3>
+
+[![](http://img.youtube.com/vi/Ni4Jeprt3Xg/0.jpg)](http://www.youtube.com/watch?v=Ni4Jeprt3Xg "Axe_principal")
+
 <img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/amplitude.jpg">
 
 1) Créer une entité polygonale; <br>
