@@ -105,6 +105,15 @@ Les années 1979 et 2007 ont été ajoutées pour l'exemple</h2>
 2) Procéder de la même façon qu’a l’étape précédente pour tracer votre axe; <br>
 3) Tracer l’axe principal des méandres.<br>
 
+Le tracé peut être automatisé grâce à l'outil 'Polygone de Voronoï'. Une vidéo a été créé dans le but de vous aider
+à tracer cet axe à l'aide QGIS.
+
+[![](http://img.youtube.com/vi/Ni4Jeprt3Xg/0.jpg)](http://www.youtube.com/watch?v=Ni4Jeprt3Xg "Axe principal")
+
+**Notez bien qu'il est plus pratique de tracer votre axe principal par dessus le résultat que vous obtenez avec **
+**le polygone de Voronoï pour mieux visualiser votre tracé, mais aussi pour en corriger à certains endroits. Même si **
+**l'outil trace un axe central parfait, il arrive qu'à certains endroits il faille adapter le tracé.**
+
 **Le résultat devrait ressembler à ceci :**<br>
 ![Figure 14](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_princ.PNG)<br>
 _Figure 9 représentant l'axe principal des méandres_<br>
