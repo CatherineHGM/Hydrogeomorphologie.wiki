@@ -1,5 +1,6 @@
 ## Espace de mobilité
 
+<div align="justify">
 L’espace de mobilité de la rivière est une information d’importance pour être en mesure d’effectuer un aménagement du territoire cohérent avec la mobilité du cours d’eau. Cet espace représente l’emplacement occupé par le lit mineur de la rivière dans le temps. Pour ce faire, un historique de la mobilité doit être fait ce qui permettra d’identifier l’espace de mobilité et faire des projections sur les zones susceptibles aux mouvements dans le futur (Choné, 2013). La méthodologie se résume en cinq étapes :<br>
 (1) Choisir les données à utiliser pour l’historique (ces données devront être standardisées), <br> 
 (2) Vectoriser le lit mineur sur plusieurs années, <br>
@@ -21,6 +22,7 @@ _Figure 1 - Photo tirée du cours de bassin versant (GEO457)_
 Trois catégories existent dépendamment du résultat. La première catégorie représente un chenal rectiligne, c’est-à-dire un chenal dont l’indice de sinuosité est inférieur à 1.05. La deuxième catégorie représente un chenal sinueux où l’indice de sinuosité varie entre 1.05 et 1.5. La troisième catégorie représente un chenal à méandre, dont l’indice de sinuosité doit être supérieur à 1.5 (Uwe, 2012). En général, la division des tronçons est faite à l’œil nu et l’indice de sinuosité est utilisé lorsqu’il y a une difficulté à catégoriser un chenal comme étant rectiligne, sinueux ou à méandre. De plus, pour valider notre division en tronçons homogènes, un modèle de pente peut être utilisé comme prescrit par Choné (2013). Si un chenal possède plus d'une catégorie de pente, alors il devient impérative de le diviser.    
 
 Une fois ces changements prises en compte, il est possible de tracer l’axe principal des méandres. Cet axe correspond au tracé de la rivière si on ne prenait pas en compte les méandres. Certains auteurs le compare à ligne médiane de la vallée (Choné, 2013). Il est aussi possible de le tracer automatiquement grâce au polygone de Voronoï. Une vidéo a été crée pour aider les utilisateurs qui auraient l'envie de tenter l'expérience. Il est même possible de valider le tracé de votre axe avec le polygone de Voronoï. À partir de l’axe principal des méandres, on doit calculer la distance qui le sépare du point maximum que la rivière à atteint à travers les années. Par-delà la mesure de la distance obtenue avec l’axe principal des méandres, il faut ajouter 5 mètres pour prendre en compte l’erreur dûe au géoréférencement (Parish, 2004). L'espace de mobilité peut alors être tracé.
+</div>
 
 ## Références
 
