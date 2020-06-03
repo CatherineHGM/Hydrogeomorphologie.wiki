@@ -78,14 +78,15 @@ Une fois tous les lignes créés, si vous n'êtes pas sûr du type de chenal alo
 
 <img width="700" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/longueur.PNG"><br>
 
-_Figure 6 représentant la mesure du talweg avec QGIS_
+_Figure 6 représentant la mesure du talweg avec QGIS_<br><br>
 2) Procéder de la même façon pour la distance à vol d'oiseau du talweg: <br>
 
 <img width="700" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/apex.PNG"><br>
 
-_Figure 7 représentant la mesure du talweg à vol d'oiseau_
-3) Noter les mesures obtenues
-4) Dans cet exemple l'indice de sinuosité égale à (358.171/72.726 = 4.9). Donc c'est un méandre.
+_Figure 7 représentant la mesure du talweg à vol d'oiseau_<br><br>
+3) Noter les mesures obtenues<br>
+4) Dans cet exemple l'indice de sinuosité égale à (358.171/72.726 = 4.9)<br>
+> L'indice de sinuosité est à 4.9, donc c'est un méandre.
 
 <h2 align="center">Vous pouvez même utiliser le MNT pour vous assurer que votre segmentation est bonne.
 Une vidéo youtube a été créé dans le but de vous aider à mieux comprendre le processus de validation grâce au MNT:</h2> 
