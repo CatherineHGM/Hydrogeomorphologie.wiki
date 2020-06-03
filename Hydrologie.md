@@ -27,11 +27,12 @@ La sédimentation dans les cours d’eau désigne la quantité de particules (s�
 ### Influence de l’homme sur la dynamique des cours d’eau : 
 Les activités anthropiques sont l’un des principaux facteurs qui influencent la dynamique des cours d’eau. En effet, ces facteurs peuvent décélérer ou accélérer l’érosion et la sédimentation. La nature du sol c’est-à-dire la composition naturelle de sa surface (géologie, topographie, etc.) est aussi déterminante dans l’accélération de l’érosion. L’homme à travers la mise à nu des sols, l’urbanisation, la construction des routes et l’agriculture contribuent à un écoulement rapide des eaux de surface tout en accélérant l’érosion. Également, la création des lacs artificiels pour des besoins d’irrigations ou de production d’électricité influence l’évolution naturelle des cours d’eau. En fonction du type d’activités anthropiques envisagé, les débits en amont peuvent être augmentés tout en diminuant les débits en aval. Cela peut de ce fait provoquer des inondations en période de crue si des mesures préventives ne sont pas prises préalablement. 
 </div>
-### Références
+
+### Références <br>
 Anctil, F. and Rousselle, J. and Lauzon, N.(2012). Hydrologie: Cheminements de l'eau, Presses internationales Polytechnique. 391p.
 
-Clément, V., 2004. Méthodes de contrôle de l’érosion, guide pratique. Biofilia inc. 2004
+Clément, V., (2004). Méthodes de contrôle de l’érosion, guide pratique. Biofilia inc.
 
 Gangbazo, G. (2011). Guide pour l’élaboration d’un plan directeur de l’eau : un manuel pour assister  les  organismes  de  bassin  versant  du  Québec  dans  la  planification  de  la  gestion  intégrée  des  ressources en eau. Québec, Québec : ministère du Développement durable, de l’Environnement et  des Parcs. 
 
-LABORDE J.P. (2009) Eléments d'hydrologie de surface Université de Nice Sophia-Antipolis, 202 p 
+LABORDE J.P. (2009). Eléments d'hydrologie de surface Université de Nice Sophia-Antipolis, 202 p.
