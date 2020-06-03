@@ -18,7 +18,7 @@ Le bassin versant désigne l’espace géographique drainé par un cours d’eau
 ### Dynamique de l’eau : 
 La dynamique d’un cours d’eau fait référence à sa géomorphologie et du fonctionnement dans son parcours. L’érosion et la sédimentation sont les deux facteurs principaux à prendre en compte pour caractériser et comprendre la dynamique des cours d’eau.  
 
-L’érosion est le mécanisme par lequel les matériaux du sol sont détachés et emporter de leur point d’origine vers un autre point (Clément, 2004). Il peut s’agir d’une érosion du sol ou de l’érosion des berges. Le premier se produit à la surface de la Terre. Les matériaux arrachés sont par la suite conduits vers les cours d’eau par ruissellement. Le deuxième se produit auprès des bordures des cours d’eau. Les éléments responsables de ces transports érosifs sont le vent, le ruissellement et la pente.  
+L’érosion est le mécanisme par lequel les matériaux du sol sont détachés et emportés de leur point d’origine vers un autre point (Clément, 2004). Il peut s’agir d’une érosion du sol ou de l’érosion des berges. Le premier se produit à la surface de la Terre. Les matériaux arrachés sont par la suite conduits vers les cours d’eau par ruissellement. Le deuxième se produit auprès des bordures des cours d’eau. Les éléments responsables de ces transports érosifs sont le vent, le ruissellement et la pente.  
 
 L’érosion provoquée par le ruissellement de l’eau est appelée érosion hydrique. Lorsque la pente est forte, la vitesse de ruissellement de l’eau augmente et par conséquent, elle peut arracher les particules du sol et accélère ainsi l’érosion. Dans le cas des pentes faibles, l’érosion hydrique est plus lente. Les particules décapées peuvent alors se déposer sous forme de sédiments.  
 
