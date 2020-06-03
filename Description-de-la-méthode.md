@@ -1,4 +1,3 @@
-# Portrait de la méthode
 <div align="justify">
 
 ### Sommaire de la méthode
