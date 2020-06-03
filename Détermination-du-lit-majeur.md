@@ -1,4 +1,6 @@
 <h2 align="center">TD2 sur la détermination du lit majeur</h2>
+
+<div align="justify">
 Comme le lit majeur représente le territoire inondé en cas de crues importantes, il est essentiel de le délimiter précisément. Cette délimitation permet ensuite d’étudier l’occupation du sol à l’intérieur du lit majeur et établir des indices pour sa caractérisation. La délimitation du lit majeur a été accomplie par l’interprétation de données dérivées du lidar. Comme mentionné par Montané et al. (2014), l’utilisation d’un modèle numérique de terrain (MNT) combiné avec un modèle numérique de pente (MNP) est la méthode la plus efficace pour délimiter le lit majeur. Pour identifier ce lit, quatre étapes ont été suivies :<br>
 (1) La Préparation du MNT;<br>
 (2) la préparation du MNP;<br>
@@ -16,6 +18,7 @@ Une fois les modèles prêts, ils ont été superposés dans le SIG. Le MNP a é
 
 <h2 align="center">Validation et ajustement de la limite du lit majeur</h2> 
 Comme la délimitation du lit majeur est principalement basée sur le jugement de l’interprète, un processus rigoureux de validation a été mis en place. Dans un premier temps, l’extension Profile Tool de QGIS a été utilisée. Cet outil permet de tracer des coupes transversales sur un MNT et ainsi obtenir un profil du terrain. Ces coupes transversales ont été réalisées tout au long de la rivière, à un intervalle maximal de 300 mètres. Des coupes additionnelles ont été ajoutées dans les secteurs où les ruptures de pente étaient moins flagrantes. Au besoin, la limite du lit majeur a été corrigée. Ensuite, les orthophotographies de 2018 d’une résolution de 20cm ont été utilisées pour valider la limite. En effet, la haute résolution de ces images permet d’identifier la présence de traces d’inondation. Par exemple, la présence de laisses de crues. 
+</div>
 
 ## Référence : 
 Montané, A., Buffin-Bélanger, T., Vinet, F., Vento, O. (2017) Mappings extreme floods with numerical floodplain modles (NFM) in France. Applied Geography, vol. 80, 15-22.
