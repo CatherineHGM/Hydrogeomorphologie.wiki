@@ -1,4 +1,5 @@
 ## Notions de géomorphologie
+<div align="justify">
 Il est très important de faire l’étude de la géomorphologie, car elle nous permet de comprendre les formes du relief terrestre (Chaput, 2006). Ainsi, faire l’étude de la géomorphologie d’un cours d’eau revient à analyser comment celui-ci peut évoluer dans le temps grâce aux différentes formes que l’on rencontre tout au long de son lit.  
 
 ### Morphologie
@@ -19,6 +20,7 @@ _Figure 1 - Représentation des différents types de chenal_
 Tous les paramètres cités ci-dessus jouent un grand rôle quant à la stabilité de la rivière en période de crue. Sachant que la rivière peut sortir de son lit à la suite de phénomènes naturels ou anthropiques, il est indispensable de caractériser le lit majeur et mineur. En effet, le simple fait de délimiter le lit mineur sert à retracer l’évolution du cours d’eau et permet de déterminer sa mobilité à travers les années. Ensuite, pour ce qui est du lit majeur, le fait de l’identifier sert à déterminer les zones d’inondations d’un cours d’eau.\
 Le lit mineur représente la partie où l’eau d’un cours d’eau s’écoule la plupart du temps. En raison de la présence continuelle de l’eau, il y a peu ou pas de végétation. Il se caractérise par la présence de berges dans ses limites et il est ainsi possible de retrouver facilement le débit plein bord en identifiant les rebords qui sont généralement bien marqués (Ballais et al., 2007).\
 Pour ce qui est du lit majeur, il représente la partie de la zone inondable. Il se caractérise par la présence de matériaux fins qui se déposent lors de grandes crues. On ne retrouve généralement pas d’éléments grossiers sur cette zone, car la puissance de l’eau diminue graduellement en traversant le lit mineur et le lit moyen. On peut l’identifier rapidement étant donné sa séparation avec le lit moyen par un talus. Les matériaux fins que l’on retrouve à sa surface font en sorte de former des terres très fertiles où la végétation pousse favorablement. Cependant, avec cette fertilité sa zone est le territoire idéal des agriculteurs qui élimine toute forme de végétation naturelle en implémentant leurs plantations (Ballais et al., 2007).
+</div>
 
 ### Références
 Ballais, J., Chave, S., Delorme-Laurent, V. & Esposito, C. (2007). Hydrogéomorphologie et inondabilité. Géographie physique et Quaternaire, 61, (1), 75–84. [En ligne] https://doi.org/10.7202/029571ar (page consulté le 5 mai 2019) 
