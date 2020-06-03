@@ -1,5 +1,6 @@
 # Classification du sol
 
+<div align="justify">
 La classification de l’occupation du sol est réalisée par photo-interprétation sur le lit majeur. Les objectifs visés sont de délimiter les objets qui occupent le lit majeur, les identifier et les classifier. Les classes ainsi choisies sont adaptées de celle de Saint-Jacques et Richard (1998). 
 
 Afin de réaliser l’étude, nous avons procédé à <br>
@@ -13,6 +14,7 @@ Pour atteindre les objectifs d’un travail sur la classification par photo inte
 ### Nomenclature et clé d’identification
 De manière générale, une nomenclature et une clé d’identification sont indispensables pour le travail d’interprétation et de classification. Les classes qui composent notre nomenclature sont au nombre de neuf (9) et sont tous délimitées en polygone et seront ensuite transformées en raster à l’étape de la mise en place des deux indices (IQLM et Vulnérabilité). Elles sont définies comme suite et représentées aussi de façon synthétisée dans le tableau X :
 (À venir...)
+</div>
 
 
 
