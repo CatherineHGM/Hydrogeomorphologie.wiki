@@ -39,7 +39,10 @@ Ajouter le MNT et le MNP sur QGIS:
 ![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/MNT_symbologie.png)<br>
 <b>Figure 3 - Représente la symbologie de la couche de MNT<b>
 
-Cette symbologie, simulant des courbes de niveau, permet à l’interprète de rapidement identifier les changements brusques d’élévation. Ces changements sont représentés par une succession de plusieurs couleurs sur un court intervalle, visible sur la figure. Dans ces cas précis, on parle de terrasse. La discrimination de ces terrasses permet une première délimitation grossière du lit majeur. On remarque également, en périphérie de la rivière, des zones aux couleurs homogènes. Ces zones ont donc des élévations similaires et sont donc liées au lit majeur.
+<div align="justify">
+
+>>> Cette symbologie, simulant des courbes de niveau, permet à l’interprète de rapidement identifier les changements brusques d’élévation. Ces changements sont représentés par une succession de plusieurs couleurs sur un court intervalle, visible sur la figure. Dans ces cas précis, on parle de terrasse. La discrimination de ces terrasses permet une première délimitation grossière du lit majeur. On remarque également, en périphérie de la rivière, des zones aux couleurs homogènes. Ces zones ont donc des élévations similaires et sont donc liées au lit majeur.
+</div>
 
 ---
 <p align="center">
@@ -88,7 +91,10 @@ Grâce à cette superposition, il est possible de tracer le lit majeur en passan
 ![Figure 8](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/litmajtrace.PNG)<br>
 <b>Figure 8 - Représente le tracé du lit majeur</b>
 
-_Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m maximum de différence. Ainsi, on peut voir dans le 2e tronçon, la couleur verte qui représente 197m et la couleur violet qui représente 198m qui sont dans le même lit majeur._
+<div align="justify">
+
+>>> Dans le même lit majeur, on peut retrouver différentes élévations entre 0-2m maximum de différence. Ainsi, on peut voir dans le 2e tronçon, la couleur verte qui représente 197m et la couleur violet qui représente 198m qui sont dans le même lit majeur.
+</div>
 
 <p align="center">
 <img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/validationlitmajeur.JPG">
@@ -106,7 +112,7 @@ L'outil est utilisé de cette façon:
 ![Figure 10](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/profiletool.PNG)<br>
 <b>Figure 9 - Représente l'outil Profil Tool</b>
 
-_Remarquez le creux dans le graphique, il représente le lit de la rivière. La plupart du graphique varie entre 198.5m et 199.5m. Par contre, aux extrémités du graphique, la pente monte soudainement. En général, cela constitue un bon indice pour mettre en place les frontières du lit majeur. Donc, on s'en sert pour valider nos tracé du lit majeur._
+>>> Remarquez le creux dans le graphique, il représente le lit de la rivière. La plupart du graphique varie entre 198.5m et 199.5m. Par contre, aux extrémités du graphique, la pente monte soudainement. En général, cela constitue un bon indice pour mettre en place les frontières du lit majeur. Donc, on s'en sert pour valider nos tracé du lit majeur.
 
 
 Une fois votre lit majeur tracé, le résultat devrait ressembler à ceci:<br>
