@@ -36,8 +36,8 @@ _Figure 2 montrant comment accéder à la résolution d'un Raster à partir de Q
 3) L'information du fournisseur apparaît à droite
 5) Dans 'Taille du pixel' la résolution apparaît (0.74 dans cet exemple)
 
-<h3 align="center">IL NE NOUS RESTE PLUS QU’A VECTORISER LES ANNÉES 1945 ET 2018.<br>
- (COMMENCER AVEC L’ANNÉE DE VOTRE CHOIX)</h3>
+>>> <h3 align="center">IL NE NOUS RESTE PLUS QU’A VECTORISER LES ANNÉES 1945 ET 2018.<br>
+>>> (COMMENCER AVEC L’ANNÉE DE VOTRE CHOIX)</h3>
 
 1) Créer un fichier shapefile grâce à l’outil ![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutshapefile.PNG) ‘Nouvelle couche shapefile’
 2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé.<br>
@@ -49,14 +49,14 @@ _Figure 3 représentant la création d'une nouvelle couche Shapefile_<br>
 5) Cliquer sur ‘Ajouter une entité polygonale’![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/entite%20polygonale.PNG) situé dans le menu en haut et tracer le polygone en essayant de suivre le tracé du lit mineur le mieux possible (servez-vous de l’outil ‘Zoom’)<br>
 6) Une fois le polygone crée faites un clic droit, ajouter un id et cliquer sur ‘OK’. 
 
-**N’oubliez pas de sauvegarder votre édition avec l’outil ‘Enregistrer les modifications de la couche’![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘Édition’ en cliquant sur ‘Basculer en mode édition’.**
+>>> **N’oubliez pas de sauvegarder votre édition avec l’outil ‘Enregistrer les modifications de la couche’![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘Édition’ en cliquant sur ‘Basculer en mode édition’.**
 
 Dépendemment de la longueur que vous choisissez de vectoriser, le résultat devrait ressembler à ceci :<br>
 
 <img width="500" height="400" src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/resultat_vecto.PNG"><br>
 _Figure 4 représentant un exemple de vectorisation_
 
-En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comment le lit de la rivière à changé entre ces années.
+>>> En jaune on distingue l’année 1945 et en brun l’année 2018. Remarquez comment le lit de la rivière à changé entre ces années.
 
 <img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/tronc.jpg">
 <h2 align="center">(Faites la division des tronçons sur l’année la plus récente)</h2>
@@ -95,7 +95,7 @@ Une vidéo youtube a été créé dans le but de vous aider à mieux comprendre 
 
 <h4 align="center">Disponible en 720p!!</h4>
 
-**Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.**
+>>> Notez bien qu'un segment homogène de rivière peut avoir plusieurs kilomètres de longueur et qu'une rivière à méandre comprend des segments linéaires.
 
 <img src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/meandre.jpg">
 (Servez vous des fichiers vectorisés pour les années 1945 et 2018)<br>
@@ -110,7 +110,7 @@ Le tracé peut être automatisé grâce à l'outil 'Polygone de Voronoï'. Une v
 
 [![](http://img.youtube.com/vi/Ni4Jeprt3Xg/0.jpg)](http://www.youtube.com/watch?v=Ni4Jeprt3Xg "Axe principal")
 
-**Notez bien qu'il est plus pratique de tracer votre axe principal par dessus le résultat que vous obtenez avec le polygone de Voronoï pour mieux visualiser votre tracé, mais aussi pour le corriger à certains endroits. Même si l'outil trace un axe central parfait, il arrive qu'à certains endroits il faille adapter le tracé, surtout lorsque les méandres sont marquées.**
+>>> Notez bien qu'il est plus pratique de tracer votre axe principal par dessus le résultat que vous obtenez avec le polygone de Voronoï pour mieux visualiser votre tracé, mais aussi pour le corriger à certains endroits. Même si l'outil trace un axe central parfait, il arrive qu'à certains endroits il faille adapter le tracé, surtout lorsque les méandres sont marquées.
 
 **Le résultat devrait ressembler à ceci :**<br>
 ![Figure 14](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/axe_princ.PNG)<br>
@@ -121,7 +121,7 @@ Les lignes en pointillé représente l’axe principal. L’année 1945 est en j
 
 1) Créer une entité polygonale; <br>
 2) Tracer le polygone en prenant le maximum d’amplitude des 4 années étudiées pour chaque tronçon; <br>
-<h4 align="center">Une fois le polygone obtenu rajouter 5 m pour combler l’erreur dû au géoréferencement</h4>
+> <h4 align="center">Une fois le polygone obtenu rajouter 5 m pour combler l’erreur dû au géoréferencement</h4>
 3) Cliquer sur l’onglet ‘Traitement’ >> Boîte à outils;<br>
 4) Écrivez <b>buffer</b> sur l’onglet ‘Rechercher…’ de la ‘Boite à outils de traitements’;<br>
 5) Sélectionner ‘Tampon’ dans l’onglet ‘Géométrie vectorielle’;<br>
