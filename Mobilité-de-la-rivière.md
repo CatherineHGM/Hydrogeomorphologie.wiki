@@ -25,8 +25,7 @@ _Figure 1 représentant l'ajout de fichier à partir de QGIS_
 2) Cliquer sur ‘Ajouter une couche’ ensuite ‘Ajouter une couche raster…’ <br>
 3) Cliquer sur ‘Ajouter’ et les fichiers s’ajoute automatiquement dans l’onglet ‘Couches’ de QGIS.
 
-**Avant de commencer la vectorisation de la rivière il est possible de vérifier la résolution des images pour vous donner une idée de leurs précisions.**<br>
-En voici un exemple:<br>
+>>> Avant de commencer la vectorisation de la rivière il est possible de vérifier la résolution des images pour vous donner une idée de leur précision. En voici un exemple:<br>
 
 ![Figure 2](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/r%C3%A9solution.PNG)<br>
 _Figure 2 montrant comment accéder à la résolution d'un Raster à partir de QGIS_<br>
