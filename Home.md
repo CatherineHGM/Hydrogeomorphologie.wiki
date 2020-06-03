@@ -27,11 +27,10 @@ _Figure 2 - Les différentes caractéristiques présentes dans une rivière, tir
 
 _Figure 3 - Représente les traces d'inondation identifiées grâce au LIDAR, tirée de (Buffin-Bélanger, 2016)._
 
-Cette nouvelle perspective prend de l’ampleur. C’est pourquoi dans le cadre d’un apprentissage par projet (APP), nous désirons la formaliser à l’aide des documents présentement disponibles, mais qui demandent une synthèse. Ce travail de vulgarisation de la théorie HGM permettra une intégration dans le cadre de cours en géomatique en plus de devenir un point de contact pour ceux
-qui veulent mieux comprendre ces principes.
+Cette nouvelle perspective prend de l’ampleur. C’est pourquoi dans le cadre d’un apprentissage par projet (APP), nous désirons la formaliser à l’aide des documents présentement disponibles, mais qui demandent une synthèse. Ce travail de vulgarisation de la théorie HGM permet une intégration dans le cadre des cours en géomatique en plus d'être un point de contact pour ceux qui veulent mieux comprendre ces principes.
 
-Au-delà de l’aspect académique, un travail pratique d’identification de l’espace de liberté devra
-s’appliquer sur la rivière Tomifobia en Estrie pour mieux appuyer les partenaires régionaux (la MRC de
+Au-delà de l’aspect académique, un travail pratique d’identification de l’espace de liberté est
+appliqué sur la rivière Tomifobia en Estrie pour mieux appuyer les partenaires régionaux (la MRC de
 Memphrémagog) à proposer des solutions adaptées à la dynamique de la rivière. 
 
 ### Références
