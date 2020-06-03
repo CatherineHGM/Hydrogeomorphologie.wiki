@@ -12,7 +12,7 @@ berges, ce qui contribue à accroître l’érosion. La vidéo de l'agence de l'
 _Vidéo 1 - Représente les dangers de la linéarisation des cours d'eau_
 
 ### Pourquoi la méthode HGM?
-<img width=600 height=800 src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/hydrogeomethode.jpg"><br>
+<img width=600 height=900 src="https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/hydrogeomethode.jpg"><br>
 
 _Figure 1 - Représente les bases de la méthode HGM._
 
