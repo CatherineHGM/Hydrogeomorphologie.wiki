@@ -36,7 +36,7 @@ https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/
 ![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/symbologie_attrayant.PNG)<br>
 <b> Fiigure 3 représentant la symbologie de notre couche Occupation_sol</b>
 
-**Si la couleur ne vous convient pas pour une valeur vous pouvez la sélectionner individuellement pour choisir une autre couleur**
+> **Si la couleur ne vous convient pas pour une valeur vous pouvez la sélectionner individuellement pour choisir une autre couleur**
 
 Le résultat attendu devrait s'approcher de celui-ci:<br>
 ![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/classification_sol_attrayant.PNG)<br>
