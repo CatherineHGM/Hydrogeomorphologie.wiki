@@ -9,7 +9,7 @@ https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/
 (2)175_4989_2018<br>
 (3)175_4987_2018<br>
 
-Une fois ces images téléchargées, servez-vous de la délimitation du lit majeur obtenu au TD2 et de la vectorisation du lit mineur dans le TD1. Vous pouvez commencer la classification. Assurez-vous d'avoir ces couches séléctionnées lorsque vous procédez à la classification du sol.<br>
+> Une fois ces images téléchargées, servez-vous de la délimitation du lit majeur obtenu au TD2 et de la vectorisation du lit mineur dans le TD1. Vous pouvez commencer la classification. Assurez-vous d'avoir ces couches séléctionnées lorsque vous procédez à la classification du sol.<br>
 
 <h3 align="center">Classification du sol sur QGIS<br></h3>
 
