@@ -20,6 +20,6 @@ Une fois les modèles prêts, ils ont été superposés dans le SIG. Le MNP a é
 Comme la délimitation du lit majeur est principalement basée sur le jugement de l’interprète, un processus rigoureux de validation a été mis en place. Dans un premier temps, l’extension Profile Tool de QGIS a été utilisée. Cet outil permet de tracer des coupes transversales sur un MNT et ainsi obtenir un profil du terrain. Ces coupes transversales ont été réalisées tout au long de la rivière, à un intervalle maximal de 300 mètres. Des coupes additionnelles ont été ajoutées dans les secteurs où les ruptures de pente étaient moins flagrantes. Au besoin, la limite du lit majeur a été corrigée. Ensuite, les orthophotographies de 2018 d’une résolution de 20cm ont été utilisées pour valider la limite. En effet, la haute résolution de ces images permet d’identifier la présence de traces d’inondation. Par exemple, la présence de laisses de crues. 
 </div>
 
-## Référence : 
+## Référence
 Montané, A., Buffin-Bélanger, T., Vinet, F., Vento, O. (2017) Mappings extreme floods with numerical floodplain modles (NFM) in France. Applied Geography, vol. 80, 15-22.
 
