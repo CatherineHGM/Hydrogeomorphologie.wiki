@@ -39,6 +39,10 @@ Pour la délimitation des objets, une norme de production a été mise en place 
 
 </div>
 
+## Référence
+
+- Saint-Jacques, N. et Richard, Y., (1998). Indice de qualité de la bande riveraine, Ministère de l’environnement et de la faune.
+
 
 
 
