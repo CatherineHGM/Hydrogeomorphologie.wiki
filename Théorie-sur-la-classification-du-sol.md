@@ -3,13 +3,13 @@
 <div align="justify">
 La classification de l’occupation du sol est réalisée par photo-interprétation sur le lit majeur. Les objectifs visés sont de délimiter les objets qui occupent le lit majeur, les identifier et les classifier. Les classes ainsi choisies sont adaptées de celle de Saint-Jacques et Richard (1998). 
 
-Afin de réaliser l’étude, nous avons procédé à <br>
+Afin de parvenir à faire la classification du sol il faut <br>
 (1) Faire l’inventaire des données disponibles sur le territoire d’étude,<br>
 (2) Élaborer et définir une nomenclature et une clé d’identification propre à notre étude,<br>
 (3) Procéder à la délimitation, l’identification et la classification des objets d’occupation de sol.<br>
 
 ### Inventaire des données
-Pour atteindre les objectifs d’un travail sur la classification par photo interprétation, certaines étapes sont indispensables telles que l’inventaire des photos aériennes disponibles et des données auxiliaires pour la validation. Nous avons décidé de faire le travail sur les ortho photos de 2018. Ce choix fut motivé par notre volonté de travailler sur les photos les plus récentes qui ont également une résolution spatiale de 20 cm, ce qui permet de voir de façon très détaillée les objets au sol.
+Pour atteindre les objectifs d’un travail sur la classification par photo interprétation, certaines étapes sont indispensables telles que l’inventaire des photos aériennes disponibles et données auxiliaires pour la validation.  le travail se fait sur sur les ortho photos de 2018 (les plus récentes). Ces ortho photos ont une résolution spatiale de 20 cm, ce qui permet de voir de façon très détaillée les objets au sol.
 
 ### Nomenclature et clé d’identification
 Le territoire est segmenté en polygones et ces polygones sont classifiés en neuf classes.<br>
