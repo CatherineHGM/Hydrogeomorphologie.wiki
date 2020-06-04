@@ -27,7 +27,7 @@ Le territoire est segmenté en polygones et ces polygones sont classifiés en ne
 |--------------------	|-----------------------------------------------------------	|
 | Arborée            	| - Arborescente dense <br>- Arborescente peu dense             |
 | Arbustive          	| - Arbustive dense <br>- Arbustive peu dense                   |
-| Terrain agricole   	| - Cultures pérennes <br>- Culture annuelles - Autres cultures |
+| Champ          	| - Cultures pérennes <br>- Culture annuelles - Autres cultures |
 | Bâti               	| - Habitations <br>- Commerces <br>- Industries                |
 | Infrastructure     	| - Routes <br>- Chemins de fer <br>- Sentier nature            |
 | Milieu humide      	| - Marécages<br> - Marais<br> - Tourbières                     |
