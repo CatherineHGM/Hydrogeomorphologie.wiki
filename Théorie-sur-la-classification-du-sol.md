@@ -35,7 +35,7 @@ Le territoire est segmenté en polygones et ces polygones sont classifiés en ne
 | Plan d'eau         	| - Autres rivières et ruisseaux<br> - Lacs                     |
 | Friche et pâturage 	| - Espaces pour bétails<br> - Champs abandonnés                |
 
-</div>
+Pour la délimitation des objets, une norme de production a été mise en place pour aboutir à un résultat uniforme et pertinent. Cette norme comporte deux points principaux. Le premier point concerne la superficie minimale à retenir pour la délimitation des polygones d’occupation du territoire qui a été fixée à 0.5 hectares (ha). Le second point de la norme de production concerne l’échelle de travail lors de la délimitation qui est maintenue à 1 : 1 000.  
 
 </div>
 
