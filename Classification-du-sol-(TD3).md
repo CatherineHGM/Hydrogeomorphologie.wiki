@@ -40,6 +40,6 @@ https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/
 
 Le résultat attendu devrait s'approcher de celui-ci:<br>
 ![Figure 6](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/classification_sol_attrayant.PNG)<br>
-<b>Figure 4 résultat obtenu suite à la classification du sol</b>
+<b>Figure 4 représentant le résultat obtenu suite à la classification du sol</b>
 
 
