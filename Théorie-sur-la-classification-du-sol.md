@@ -1,9 +1,9 @@
 # Classification du sol
 
 <div align="justify">
-La classification de l’occupation du sol est réalisée par photo-interprétation sur le lit majeur. Les objectifs visés sont de délimiter les objets qui occupent le lit majeur, les identifier et les classifier. Les classes ainsi choisies sont adaptées de celle de Saint-Jacques et Richard (1998).<br>
+La classification de l’occupation du sol est réalisée par photo-interprétation sur le lit majeur. Les objectifs visés sont de délimiter les objets qui occupent le lit majeur, les identifier et les classifier. Les classes ainsi choisies sont adaptées de celle de Saint-Jacques et Richard (1998).<br><br>
 
-Afin de parvenir à faire la classification du sol il faut: <br>
+Afin de parvenir à faire la classification du sol il faut: <br><br>
 (1) Faire l’inventaire des données disponibles sur le territoire d’étude,<br>
 (2) Élaborer et définir une nomenclature et une clé d’identification propre à notre étude,<br>
 (3) Procéder à la délimitation, l’identification et la classification des objets d’occupation de sol.<br>
