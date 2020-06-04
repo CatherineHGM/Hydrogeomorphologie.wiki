@@ -20,7 +20,23 @@ Le territoire est segmenté en polygones et ces polygones sont classifiés en ne
 - <b>La classe infrastructure</b>: cette classe favorise un ruissellement rapide et un apport significatif des nutriments et des sédiments du milieu terrestre vers les cours d’eau (Saint-Jacques et Richard, 1998).  Elle renferme les routes, les pistes cyclables, le sentier nature  et les chemins de fer. Les composantes de cette classe peuvent avoir des vulnérabilités très élevées si elles sont situées dans le lit majeur. 
 - <b>Le plan d’eau</b> : elle regroupe tous les cours d’eau permanents, temporaires autre que la rivière à l'étude. Elle prend aussi en compte les petits plans d’eau qu’on retrouve à divers endroits dans la zone d’étude.
 - <b>La classe milieu humide</b>: cette classe regroupe les endroits saturés d’eau ou inondés pendant une longue période. C’est une zone de transition entre les milieux aquatique et le terrestres (Provencher et Dubois, 2007). Elle est composée de marais, de marécages, de tourbières et d’eaux peu profondes.  
-- <b>La classe friches et pâturages</b>: elle renferme les espaces couverts d’herbes utilisés par le bétails ainsi que la terre agricole mise en abandon.   
+- <b>La classe friches et pâturages</b>: elle renferme les espaces couverts d’herbes utilisés par le bétails ainsi que la terre agricole mise en abandon.<br>
+<h3>Tableau 4 - Les différentes classes d’occupation du territoire</h3>
+
+| Composante         	| Liste des éléments                                        	|
+|--------------------	|-----------------------------------------------------------	|
+| Arborée            	| - Arborescente dense <br>- Arborescente peu dense             |
+| Arbustive          	| - Arbustive dense <br>- Arbustive peu dense                   |
+| Terrain agricole   	| - Cultures pérennes <br>- Culture annuelles - Autres cultures |
+| Bâti               	| - Habitations <br>- Commerces <br>- Industries                |
+| Infrastructure     	| - Routes <br>- Chemins de fer <br>- Sentier nature            |
+| Milieu humide      	| - Marécages<br> - Marais<br> - Tourbières                     |
+| Sol nu             	| - Sables<br> - Argiles<br> - Autres sédiments                 |
+| Plan d'eau         	| - Autres rivières et ruisseaux<br> - Lacs                     |
+| Friche et pâturage 	| - Espaces pour bétails<br> - Champs abandonnés                |
+
+</div>
+
 </div>
 
 
