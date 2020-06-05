@@ -13,7 +13,7 @@ Le cycle hydrologique ou cycle de l’eau explique l’ensemble des cheminements
 Figure 1 : Cycle hydrologique tiré de Anctil, et al., (2005, p.02). 
 
 ### Bassin versant : 
-Le bassin versant désigne l’espace géographique drainé par un cours d’eau principal et des cours d’eau secondaires. Les eaux de pluie qui tombent sur ce territoire convergent vers un même point de sortie de l’amont vers l’aval appelé exutoire (Larocque, 2019). Il existe des bassins versants hydrologiques ou topographiques et des bassins versants hydrogéologiques. Le premier est délimité par des crêtes topographiques séparant les différents cours d’eau appelée lignes de partage des eaux. Le second quant à lui est délimité par des crêtes piézométriques (hauteur de l’eau dans le sol) (Gangbazo, 2011). 
+Le bassin versant désigne l’espace géographique drainé par un cours d’eau principal et des cours d’eau secondaires. Les eaux de pluie qui tombent sur ce territoire convergent vers un même point de sortie de l’amont vers l’aval appelé exutoire. Il existe des bassins versants hydrologiques ou topographiques et des bassins versants hydrogéologiques. Le premier est délimité par des crêtes topographiques séparant les différents cours d’eau appelée lignes de partage des eaux. Le second quant à lui est délimité par des crêtes piézométriques (hauteur de l’eau dans le sol) (Gangbazo, 2011). 
 
 ### Dynamique de l’eau : 
 La dynamique d’un cours d’eau fait référence à sa géomorphologie et du fonctionnement dans son parcours. L’érosion et la sédimentation sont les deux facteurs principaux à prendre en compte pour caractériser et comprendre la dynamique des cours d’eau.  
