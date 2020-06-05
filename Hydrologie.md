@@ -13,7 +13,9 @@ Le cycle hydrologique ou cycle de l’eau explique l’ensemble des cheminements
 Figure 1 : Cycle hydrologique tiré de Anctil, et al., (2005, p.02). 
 
 ### Bassin versant : 
-Le bassin versant désigne l’espace géographique drainé par un cours d’eau principal et des cours d’eau secondaires. Les eaux de pluie qui tombent sur ce territoire convergent vers un même point de sortie de l’amont vers l’aval appelé exutoire. Il existe des bassins versants hydrologiques ou topographiques et des bassins versants hydrogéologiques. Le premier est délimité par des crêtes topographiques séparant les différents cours d’eau appelée lignes de partage des eaux. Le second quant à lui est délimité par des crêtes piézométriques (hauteur de l’eau dans le sol) (Gangbazo, 2011). 
+Le bassin versant désigne l’espace géographique drainé par un cours d’eau principal et des cours d’eau secondaires. Les eaux de pluie qui tombent sur ce territoire convergent vers un même point de sortie de l’amont vers l’aval appelé exutoire. Il existe des bassins versants hydrologiques ou topographiques et des bassins versants hydrogéologiques. Le premier est délimité par des crêtes topographiques séparant les différents cours d’eau appelée lignes de partage des eaux. Le second quant à lui est délimité par des crêtes piézométriques (hauteur de l’eau dans le sol) (Gangbazo, 2011).<br>
+![bassin versant](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/bassin%20versant.jpg)<br>
+
 
 ### Dynamique de l’eau : 
 La dynamique d’un cours d’eau fait référence à sa géomorphologie et du fonctionnement dans son parcours. L’érosion et la sédimentation sont les deux facteurs principaux à prendre en compte pour caractériser et comprendre la dynamique des cours d’eau.  
@@ -30,6 +32,9 @@ Les activités anthropiques sont l’un des principaux facteurs qui influencent 
 
 ### Références <br>
 Anctil, F. and Rousselle, J. and Lauzon, N.(2012). Hydrologie: Cheminements de l'eau, Presses internationales Polytechnique. 391p.
+
+SYNDICAT MIXTE VIENNE & AFFLUENTS (2020). Schéma d’un bassin versant théorique [images], sur le site SYNDICAT MIXTE VIENNE & AFFLUENTS. Consulté le 5 juin. 2020.
+https://www.smva86.fr/les-bassins-versants-article-4-0-3.html
 
 Clément, V., (2004). Méthodes de contrôle de l’érosion, guide pratique. Biofilia inc.
 
