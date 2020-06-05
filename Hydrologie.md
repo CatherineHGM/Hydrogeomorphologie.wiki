@@ -15,6 +15,7 @@ Figure 1 : Cycle hydrologique tiré de Anctil, et al., (2005, p.02).
 ### Bassin versant : 
 Le bassin versant désigne l’espace géographique drainé par un cours d’eau principal et des cours d’eau secondaires. Les eaux de pluie qui tombent sur ce territoire convergent vers un même point de sortie de l’amont vers l’aval appelé exutoire. Il existe des bassins versants hydrologiques ou topographiques et des bassins versants hydrogéologiques. Le premier est délimité par des crêtes topographiques séparant les différents cours d’eau appelée lignes de partage des eaux. Le second quant à lui est délimité par des crêtes piézométriques (hauteur de l’eau dans le sol) (Gangbazo, 2011).<br>
 ![bassin versant](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/bassin%20versant.jpg)<br>
+Figure 2 - Bassin versant tirée de SYNDICAT MIXTE VIENNE & AFFLUENTS (2020).
 
 
 ### Dynamique de l’eau : 
