@@ -23,25 +23,25 @@ Pour ce qui est du lit majeur, il représente la partie de la zone inondable. Il
 </div>
 
 ### Références
-Ballais, J., Chave, S., Delorme-Laurent, V. & Esposito, C. (2007). Hydrogéomorphologie et inondabilité. Géographie physique et Quaternaire, 61, (1), 75–84. [En ligne] https://doi.org/10.7202/029571ar (page consulté le 5 mai 2019) 
+- Ballais, J., Chave, S., Delorme-Laurent, V. & Esposito, C. (2007). Hydrogéomorphologie et inondabilité. Géographie physique et Quaternaire, 61, (1), 75–84. [En ligne] https://doi.org/10.7202/029571ar (page consulté le 5 mai 2019) 
 
-Bérubé, Johan. (2014). Étude de la dynamique de barrages suspendus dans une transition fluviale, rivière MITIS, BAS-SAINT-LAURENT. [En ligne]                                               http://semaphore.uqar.ca/1033/1/Johan_Berube_octobre2014.pdf (page consulté le 27 mai 2019) 
+- Bérubé, Johan. (2014). Étude de la dynamique de barrages suspendus dans une transition fluviale, rivière MITIS, BAS-SAINT-LAURENT. [En ligne]                                               http://semaphore.uqar.ca/1033/1/Johan_Berube_octobre2014.pdf (page consulté le 27 mai 2019) 
 
-Chaput, Jean-Louis. (2006). Initiation à la géomorphologie (2e éd.). Paris : Ellipses Marketing.  
+- Chaput, Jean-Louis. (2006). Initiation à la géomorphologie (2e éd.). Paris : Ellipses Marketing.  
 
-Choné, G. (2013) L’espace de mobilité des rivières du sud du Québec: implications pour les écosystèmes et la gestion des rivières dans une perspective de changement climatique. Mémoire de maîtrise, Département de géographie, urbanisme et environnement. Université de Concordia, Montréal, Canada, 91 p. 
+- Choné, G. (2013) L’espace de mobilité des rivières du sud du Québec: implications pour les écosystèmes et la gestion des rivières dans une perspective de changement climatique. Mémoire de maîtrise, Département de géographie, urbanisme et environnement. Université de Concordia, Montréal, Canada, 91 p. 
 
-Church, M. (2006) Bed Material Transport and the Morphology of Alluvial River Channels.Annual Review of Earth and Planetary Sciences [En ligne]: sfu.ca/~jvenditt/geog213/readings/Church_annurev.earth.33.092203.pdf (page consultée le 15 mai 2019). 
+- Church, M. (2006) Bed Material Transport and the Morphology of Alluvial River Channels.Annual Review of Earth and Planetary Sciences [En ligne]: sfu.ca/~jvenditt/geog213/readings/Church_annurev.earth.33.092203.pdf (page consultée le 15 mai 2019). 
 
-Demers, S., Olsen, T., Buffin-Belanger, T., Marchand, J.P., M.Biron, P., Morneau, F. (2014). Hydrogéomorphologie appliquée à la gestion de l'aléa d'inondation en climat tempéré froid : L’exemple de la rivière Matane (Québec). De géographie physique et environnement,volume VIII. [En ligne]: journals.openedition.org/physio-geo/3813#bibliography (page consultée le 10 Mai 2019). 
+- Demers, S., Olsen, T., Buffin-Belanger, T., Marchand, J.P., M.Biron, P., Morneau, F. (2014). Hydrogéomorphologie appliquée à la gestion de l'aléa d'inondation en climat tempéré froid : L’exemple de la rivière Matane (Québec). De géographie physique et environnement,volume VIII. [En ligne]: journals.openedition.org/physio-geo/3813#bibliography (page consultée le 10 Mai 2019). 
 
-El ghachi, M. (2017). Initiation à la géomorphologie fluviale. Université Sultan Moulay  Slimane [En ligne]:  
+- El ghachi, M. (2017). Initiation à la géomorphologie fluviale. Université Sultan Moulay  Slimane [En ligne]:  
 talibbm.com/wp-content/uploads/2019/03/Cours-de-Dynamique-fluviale-21-05-2017-1.pdf (page consultée le 17 mai 2019). 
 
-Iware, M. (2004), River Morphology and Channel Processes, in Fresh Surface Water, [Ed. James C.I. Dooge], in Encyclopedia of Life Support Systems (EOLSS), Developed under the Auspices of the UNESCO, Eolss Publishers, Oxford ,UK, [http://www.eolss.net] 
+- Iware, M. (2004), River Morphology and Channel Processes, in Fresh Surface Water, [Ed. James C.I. Dooge], in Encyclopedia of Life Support Systems (EOLSS), Developed under the Auspices of the UNESCO, Eolss Publishers, Oxford ,UK, [http://www.eolss.net] 
 
-MARCOULX-VIEL, Pierluc. (2015). Espace de liberté des cours d'eau: s'inspirer des meilleurs pratiques pour définir un cadre de gestion québécois.[En ligne] https://www.usherbrooke.ca/environnement/fileadmin/sites/environnement/documents/Essais_2015/Marcoux-Viel_P__2015-01-26_.pdf (page consultée le 7 mai 2019) 
+- MARCOULX-VIEL, Pierluc. (2015). Espace de liberté des cours d'eau: s'inspirer des meilleurs pratiques pour définir un cadre de gestion québécois.[En ligne] https://www.usherbrooke.ca/environnement/fileadmin/sites/environnement/documents/Essais_2015/Marcoux-Viel_P__2015-01-26_.pdf (page consultée le 7 mai 2019) 
 
-Piton, G., Philippe, F., Tacnet, J.M. (2018). Caractérisation des altérations de la géomorphologie naturelle d'un cours d'eau Application du Morphological Quality Index (MQI) aux projets d'aménagement du Grand Buëch à La Faurie. Sciences, Eaux & Territoires [En ligne]: www.set-revue.fr/sites/default/files/articles/pdf/set-revue-gemapi-mqi-geomorphologie-amenagement.pdf (page consultée le 18 mai 2019). 
+- Piton, G., Philippe, F., Tacnet, J.M. (2018). Caractérisation des altérations de la géomorphologie naturelle d'un cours d'eau Application du Morphological Quality Index (MQI) aux projets d'aménagement du Grand Buëch à La Faurie. Sciences, Eaux & Territoires [En ligne]: www.set-revue.fr/sites/default/files/articles/pdf/set-revue-gemapi-mqi-geomorphologie-amenagement.pdf (page consultée le 18 mai 2019). 
 
-Valadas, Bernard. (2004). Géomorphologie dynamique. Paris : Armand Colin. 
+- Valadas, Bernard. (2004). Géomorphologie dynamique. Paris : Armand Colin. 
