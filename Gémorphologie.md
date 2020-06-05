@@ -14,7 +14,7 @@ En étudiant un cours d’eau, il est clair de constater que son lit change cons
   Ainsi, il est dit (Church, 2006) que plus la pente d’un chenal est marquée, plus la stabilité est diminuée et la granulométrie augmentée. Ainsi, pour ces trois paramètres, il y a plus de chances de retrouver un cours d’eau de type rectiligne. Ensuite, plus la pente est faible, plus la stabilité augmente et la granulométrie diminue. Avec l’augmentation de ces trois paramètres, il est donc plus commun de retrouver dans l’ordre, des types de cours d’eau à tresses, à méandre et, enfin, anastomosés.\
 ![Figure 1 : Schéma expliquant l’évolution de la granulométrie avec la forme du lit (Church, 2006)](https://user-images.githubusercontent.com/50757358/61593799-2da7a280-abb2-11e9-89a6-13c6f18042cd.png)<br>
 
-_Figure 1 - Représentation des différents types de chenal tirée de Church (2006)._
+Figure 1 - Représentation des différents types de chenal tirée de Church (2006).
 
 ### Classification du lit mineur et du lit majeur
 Tous les paramètres cités ci-dessus jouent un grand rôle quant à la stabilité de la rivière en période de crue. Sachant que la rivière peut sortir de son lit à la suite de phénomènes naturels ou anthropiques, il est indispensable de caractériser le lit majeur et mineur. En effet, le simple fait de délimiter le lit mineur sert à retracer l’évolution du cours d’eau et permet de déterminer sa mobilité à travers les années. Ensuite, pour ce qui est du lit majeur, le fait de l’identifier sert à déterminer les zones d’inondations d’un cours d’eau.\
