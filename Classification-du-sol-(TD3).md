@@ -17,6 +17,9 @@ https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/
 2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé. Vous devez ajouter une colonne dans la section <b> Nouveau champ </b> et lui attribuer un nom significatif comme <b>Type occupation</b>.<br> 
 4) Cliquer finalement sur <b> Ajouter à la liste des champs </b> <br>
 5) Cliquer sur OK<br>
+
+>>> Assurez vous d'avoir la bonne projection lorsque vous créez une nouvelle couche.(exemple: ici la projection est le NAD83/MTM zone7).<br>
+
 ![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/vectorisation.PNG)<br>
 **Figure 2 représentant la création d'une nouvelle couche Shapefile**<br>
 
