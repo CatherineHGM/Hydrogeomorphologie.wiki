@@ -26,7 +26,9 @@ https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/
 6) Le fichier apparaît dans le menu de gauche<br>
 7) Faites un clic droit sur le fichier et cliquer sur ‘Basculer en mode édition‘<br>
 8) Cliquer sur ‘Ajouter une entité polygonale’![Figure 4](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/entite%20polygonale.PNG) situé dans le menu en haut et tracer le polygone en essayant de suivre le tracé de votre zone d'occupation du sol (servez-vous de l’outil ‘Zoom’)<br>
-9) Une fois le polygone crée faites un clic droit, ajouter un <b>id</b> ainsi qu'un <b>type d'occupation</b>, cliquer sur ‘OK’. 
+9) Une fois le polygone crée faites un clic droit, ajouter un <b>id</b> ainsi qu'un <b>type d'occupation</b>, cliquer sur ‘OK’.
+
+>>> Répétez cette étape pour le reste de vos entités.
 
 **N’oubliez pas de sauvegarder votre édition avec l’outil ‘Enregistrer les modifications de la couche’![Figure 5](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/sauvegarde.PNG) et de sortir du mode ‘Édition’ en cliquant sur ‘Basculer en mode édition’. Les choix de classification du sol sont Arborée, Arbustive, Champ, Friche/paturage, Infrastructure, Milieu humide, Plan d'Eau et milieu humide.**
 
