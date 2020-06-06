@@ -9,7 +9,7 @@ Afin de parvenir à faire la classification du sol il faut: <br>
 (3) Procéder à la délimitation, l’identification et la classification des objets d’occupation de sol.<br>
 
 ### Inventaire des données
-Pour atteindre les objectifs d’un travail sur la classification par photo interprétation, certaines étapes sont indispensables telles que l’inventaire des photos aériennes disponibles et données auxiliaires pour la validation.  le travail se fait sur sur les ortho photos de 2018 (les plus récentes). Ces ortho photos ont une résolution spatiale de 20 cm, ce qui permet de voir de façon très détaillée les objets au sol.
+Pour atteindre les objectifs d’un travail sur la classification par photo interprétation, certaines étapes sont indispensables telles que l’inventaire des photos aériennes disponibles et données auxiliaires pour la validation.  le travail se fait sur sur les photos aériennes les plus récentes. Ces photos aériennes doivent avoir une bonne résolution spatiale pour permettre de voir de façon très détaillée les objets au sol.
 
 ### Nomenclature et clé d’identification
 Le territoire est segmenté en polygones et ces polygones sont classifiés en neuf classes.<br>
