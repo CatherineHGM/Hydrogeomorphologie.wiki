@@ -14,7 +14,7 @@ https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/
 <h3 align="center">Classification du sol sur QGIS<br></h3>
 
 1) Créer une entité polygonale du nom de <b>Occupation_sol</b>  ![Figure 2](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/ajoutshapefile.PNG) ‘Nouvelle couche shapefile’
-2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé. Vous devez ajouter une colonne dans la section <b> Nouveau champ </b> et la nommer <b>Type_occupation</b>.<br> 
+2) Ce menu apparaît et il vous faut créer un polygone en prenant soin de préciser l’emplacement de la couche (nom de fichier) ainsi que la projection utilisé. Vous devez ajouter une colonne dans la section <b> Nouveau champ </b> et lui attribuer un nom significatif comme <b>Type occupation</b>.<br> 
 4) Cliquer finalement sur <b> Ajouter à la liste des champs </b> <br>
 5) Cliquer sur OK<br>
 ![Figure 3](https://github.com/Tarekhydro/Hydrogeomorphologie/blob/master/image/vectorisation.PNG)<br>
