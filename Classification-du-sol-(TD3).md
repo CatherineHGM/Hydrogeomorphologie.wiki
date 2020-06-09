@@ -52,4 +52,4 @@ Le résultat attendu devrait s'approcher de celui-ci:<br>
 Si vous voulez les résultats, allez à l'adresse suivante: <br>
 https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fbagt2301%5Fusherbrooke%5Fca%2FDocuments%2FTravaux%20dirig%C3%A9s<br>
 
-**Aller sur TD#3 et télecharger le fiichier sol.geojson **
+**Aller sur TD#3 et télécharger le fichier 'sol.geojson'.**
