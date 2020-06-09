@@ -1,14 +1,15 @@
 # Classification du sol
 
-Avec l'identification du lit majeur il est possible de classifier le sol. Pour cela, télécharger les trois photos aériennes suivantes:<br>
+Avec l'identification du lit majeur il est possible de classifier le sol.<br>
+
+Aller à l'adresse suivante:<br>
+https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fbagt2301%5Fusherbrooke%5Fca%2FDocuments%2FTravaux%20dirig%C3%A9s<br>
 
 <b>Aller sur TD1 => Photos aerienne<b><br>
-
+Télécharger les trois photos aériennes suivantes:<br>
 (1)175_4991_2018<br>
 (2)175_4989_2018<br>
 (3)175_4987_2018<br>
-
-https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fbagt2301%5Fusherbrooke%5Fca%2FDocuments%2FTravaux%20dirig%C3%A9s<br>
 
 
 > **Une fois ces images téléchargées, servez-vous de la délimitation du lit majeur obtenu au TD2. Vous pouvez commencer la classification. Assurez-vous d'avoir ces couches séléctionnées lorsque vous procédez à la classification du sol.**<br>
