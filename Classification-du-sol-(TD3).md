@@ -50,6 +50,6 @@ Le résultat attendu devrait s'approcher de celui-ci:<br>
 <b>Figure 4 représentant le résultat obtenu suite à la classification du sol</b>
 
 Si vous voulez les résultats, allez à l'adresse suivante: <br>
-https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/15/onedrive.aspx?originalPath=aHR0cHM6Ly91c2hlcmJyb29rZS1teS5zaGFyZXBvaW50LmNvbS86ZjovZy9wZXJzb25hbC9iYWd0MjMwMV91c2hlcmJyb29rZV9jYS9FaHE4OXV3UlhFWkV1VkZyOXY4ZGNFb0I5R1pqcmZWR3k2cVFELWpac3FrTElBP3J0aW1lPS1NZEtIWDhNMkVn&id=%2Fpersonal%2Fbagt2301%5Fusherbrooke%5Fca%2FDocuments%2FTravaux%20dirig%C3%A9s
+https://usherbrooke-my.sharepoint.com/personal/bagt2301_usherbrooke_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fbagt2301%5Fusherbrooke%5Fca%2FDocuments%2FTravaux%20dirig%C3%A9s<br>
 
 **Aller sur TD#3 et télecharger le fiichier sol.geojson **
