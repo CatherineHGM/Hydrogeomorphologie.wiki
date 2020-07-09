@@ -3,7 +3,6 @@
 ### Méthode HGM
 
 * [Accueil](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki)
-* [TEST](https://github.com/CatherineHGM/Hydrogeomorphologie/wiki/TEST)
 * [Objectifs du projet](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Objectifs-du-projet)
 * [Historique de la méthode](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Historique-de-la-m%C3%A9thode)
 * [Hydrologie](https://github.com/Tarekhydro/Hydrogeomorphologie/wiki/Hydrologie)
