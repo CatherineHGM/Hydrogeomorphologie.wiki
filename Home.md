@@ -1,4 +1,3 @@
-
 <h1 align="center">La méthode hydrogéomorphologique</h1>
 
 <div align="justify">
