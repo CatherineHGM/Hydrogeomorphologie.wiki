@@ -131,6 +131,9 @@ https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq
 **Aller dans le dossier 'TD#2'**<br>
 **Télécharger le fichier qui se trouve dans le dossier _'Résultats'_.**
 
+### Pour aller plus loin
+Essayez de délimiter le lit majeur de la rivière de votre choix en se servant de l'outil 'Profile tool'. 
+
 
    
 
