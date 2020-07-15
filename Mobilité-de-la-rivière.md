@@ -146,6 +146,9 @@ https://usherbrooke-my.sharepoint.com/:f:/g/personal/bagt2301_usherbrooke_ca/Ehq
 **Aller dans le dossier 'TD#1'**<br>
 **Télécharger tous les fichiers dans le dossier 'Résultats'.**
 
+### Pour aller plus loin
+Faites le TD en ajoutant aussi les années 1979 et 2007 pour mieux visualiser le changement du lit de la rivière au cours des années.
+
 
 
 
